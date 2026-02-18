@@ -591,6 +591,55 @@ ul[role="list"] {
   line-height: 1.7;
 }
 
+/* ============================================================
+   How It Works  (Phase 2c — step 5)
+   ============================================================ */
+.how-it-works {
+  padding-block: var(--space-3xl);
+  background-color: var(--color-surface);
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+}
+
+.steps__item {
+  display: flex;
+  gap: var(--space-lg);
+  align-items: flex-start;
+}
+
+.steps__number {
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--color-accent);
+  border: 2px solid var(--color-accent);
+  border-radius: 50%;
+}
+
+.steps__heading {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-block-end: var(--space-sm);
+}
+
+.steps__body {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
 /* Desktop layout — single breakpoint */
 @media (min-width: 768px) {
   .nav__hamburger {
@@ -641,6 +690,15 @@ ul[role="list"] {
   .comparison__divider {
     padding-inline: var(--space-md);
     padding-block-start: 8rem;
+  }
+
+  .steps {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .steps__item {
+    flex-direction: column;
+    align-items: flex-start;
   }
 }
 
