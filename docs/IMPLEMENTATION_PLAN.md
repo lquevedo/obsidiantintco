@@ -70,7 +70,7 @@ Build out every section in `index.html` with semantic markup, correct heading hi
 - [x] How It Works section built
 - [x] Testimonials section built
 - [x] Service Area section built
-- [ ] Quote Form section built (form markup only — submission wired in Phase 5)
+- [x] Quote Form section built (form markup only — submission wired in Phase 5)
 - [ ] Footer built
 
 ---
