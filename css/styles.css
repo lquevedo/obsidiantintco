@@ -640,6 +640,79 @@ ul[role="list"] {
   line-height: 1.6;
 }
 
+/* ============================================================
+   Testimonials  (Phase 2c — step 6)
+   ============================================================ */
+.reviews {
+  padding-block: var(--space-3xl);
+  background-color: var(--color-bg);
+}
+
+.reviews__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+  margin-block-end: var(--space-xl);
+}
+
+.review-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: var(--space-xl);
+}
+
+.review-card__stars {
+  display: flex;
+  gap: var(--space-xs);
+}
+
+.review-card__stars svg {
+  width: 16px;
+  height: 16px;
+  stroke: var(--color-accent);
+  fill: var(--color-accent);
+}
+
+.review-card__quote {
+  flex: 1;
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+  font-style: italic;
+}
+
+.review-card__author {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  padding-block-start: var(--space-lg);
+  border-top: 1px solid var(--color-border);
+}
+
+.review-card__name {
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.review-card__location {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.reviews__disclaimer {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  text-align: center;
+  font-style: italic;
+  opacity: 0.6;
+}
+
 /* Desktop layout — single breakpoint */
 @media (min-width: 768px) {
   .nav__hamburger {
@@ -699,6 +772,10 @@ ul[role="list"] {
   .steps__item {
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  .reviews__grid {
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 
