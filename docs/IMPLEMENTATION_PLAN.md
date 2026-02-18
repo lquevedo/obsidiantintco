@@ -80,34 +80,34 @@ Build out every section in `index.html` with semantic markup, correct heading hi
 Design a clean, modern, mobile-first layout. No CSS framework — custom CSS only.
 
 ### 3a. Foundations
-- [ ] CSS reset / normalize
-- [ ] Define CSS custom properties (colors, fonts, spacing, border-radius) — establish brand palette (dark/obsidian tones, accent color — confirm with owner)
-- [ ] Base typography styles (body, headings, links)
-- [ ] Utility classes if needed (container widths, text alignment, etc.)
+- [x] CSS reset / normalize
+- [x] Define CSS custom properties (colors, fonts, spacing, border-radius) — establish brand palette (dark/obsidian tones, accent color — confirm with owner)
+- [x] Base typography styles (body, headings, links)
+- [x] Utility classes if needed (container widths, text alignment, etc.)
 
 ### 3b. Component Styles
-- [ ] Navigation (desktop + mobile hamburger menu)
-- [ ] Hero section (background image/overlay, CTA buttons)
-- [ ] Value-prop cards (Why Choose Us)
-- [ ] Package cards (Packages section)
-- [ ] Comparison block (Carbon vs Ceramic)
-- [ ] Numbered steps (How It Works)
-- [ ] Testimonial cards
-- [ ] Service area + map embed
-- [ ] Quote form + contact info block
-- [ ] Footer
+- [x] Navigation (desktop + mobile hamburger menu)
+- [x] Hero section (background image/overlay, CTA buttons)
+- [x] Value-prop cards (Why Choose Us)
+- [x] Package cards (Packages section)
+- [x] Comparison block (Carbon vs Ceramic)
+- [x] Numbered steps (How It Works)
+- [x] Testimonial cards
+- [x] Service area + map embed
+- [x] Quote form + contact info block
+- [x] Footer
 
 ### 3c. Responsive Design
-- [ ] Mobile-first base styles
-- [ ] Tablet breakpoint (~768px)
-- [ ] Desktop breakpoint (~1024px)
-- [ ] Test: contact info block stacks above form on mobile (per wireframe note)
-- [ ] Test: phone number is prominent and tap-to-call on mobile
-- [ ] Test: all buttons and form inputs are easily tappable (min 44×44px touch targets)
+- [x] Mobile-first base styles
+- [x] Tablet breakpoint (~768px)
+- [x] Desktop breakpoint (~1024px)
+- [x] Test: contact info block stacks above form on mobile (per wireframe note)
+- [x] Test: phone number is prominent and tap-to-call on mobile
+- [x] Test: all buttons and form inputs are easily tappable (min 44×44px touch targets)
 
 ### 3d. Typography & Fonts
-- [ ] Google Fonts loaded with `font-display: swap`
-- [ ] Heading and body font pairings applied
+- [x] Google Fonts loaded with `font-display: swap`
+- [x] Heading and body font pairings applied
 
 ---
 
