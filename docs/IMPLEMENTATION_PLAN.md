@@ -10,7 +10,7 @@ Reference docs: `INITIAL_WIREFRAME.md` · `TECHNICAL_SPEC.md` · `SEO_STRATEGY.m
 
 Set up the file structure, external dependencies, and local dev environment.
 
-- [ ] Create the project directory structure:
+- [x] Create the project directory structure:
   ```
   obsidian-tint/
   ├── index.html
@@ -26,10 +26,10 @@ Set up the file structure, external dependencies, and local dev environment.
   ├── robots.txt
   └── docs/
   ```
-- [ ] Add Google Fonts link in `<head>` (choose 1–2 fonts that fit the brand — confirm with owner)
-- [ ] Add Lucide Icons CDN script (`unpkg.com/lucide`)
-- [ ] Add viewport meta tag: `<meta name="viewport" content="width=device-width, initial-scale=1">`
-- [ ] Confirm the site can be opened locally in a browser with no build step
+- [x] Add Google Fonts link in `<head>` (Montserrat + Open Sans)
+- [x] Add Lucide Icons CDN script (`unpkg.com/lucide`)
+- [x] Add viewport meta tag: `<meta name="viewport" content="width=device-width, initial-scale=1">`
+- [x] Confirm the site can be opened locally in a browser with no build step
 
 ---
 
