@@ -492,6 +492,105 @@ ul[role="list"] {
   margin-inline: auto;
 }
 
+/* ============================================================
+   Carbon vs Ceramic Comparison  (Phase 2c — step 4)
+   ============================================================ */
+.comparison {
+  padding-block: var(--space-3xl);
+  background-color: var(--color-bg);
+}
+
+.comparison__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+  margin-block-end: var(--space-xl);
+}
+
+.comparison__col {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: var(--space-xl);
+}
+
+.comparison__col-header {
+  margin-block-end: var(--space-lg);
+  padding-block-end: var(--space-lg);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.comparison__label {
+  display: inline-block;
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--color-text);
+  margin-block-end: var(--space-xs);
+}
+
+.comparison__label--accent {
+  color: var(--color-accent);
+}
+
+.comparison__col-tagline {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+.comparison__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  margin-block-end: var(--space-lg);
+}
+
+.comparison__list li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}
+
+.comparison__list svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  margin-block-start: 0.1em;
+  stroke: var(--color-accent);
+}
+
+.comparison__verdict {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-text);
+  font-style: italic;
+  padding-block-start: var(--space-lg);
+  border-top: 1px solid var(--color-border);
+}
+
+.comparison__divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--color-text-muted);
+}
+
+.comparison__summary {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  text-align: center;
+  max-width: 65ch;
+  margin-inline: auto;
+  line-height: 1.7;
+}
+
 /* Desktop layout — single breakpoint */
 @media (min-width: 768px) {
   .nav__hamburger {
@@ -532,6 +631,16 @@ ul[role="list"] {
 
   .packages__grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .comparison__grid {
+    grid-template-columns: 1fr auto 1fr;
+    align-items: start;
+  }
+
+  .comparison__divider {
+    padding-inline: var(--space-md);
+    padding-block-start: 8rem;
   }
 }
 

@@ -66,7 +66,7 @@ Build out every section in `index.html` with semantic markup, correct heading hi
 - [x] Hero section built
 - [x] Why Choose Us section built
 - [x] Packages section built
-- [ ] Carbon vs Ceramic section built
+- [x] Carbon vs Ceramic section built
 - [ ] How It Works section built
 - [ ] Testimonials section built
 - [ ] Service Area section built
