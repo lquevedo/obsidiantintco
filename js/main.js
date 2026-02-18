@@ -1,2 +1,4 @@
 /* Obsidian Tint Co. — main.js */
-/* JavaScript will be added in Phase 4 */
+
+/* Lucide icons — replace all <i data-lucide="..."> elements */
+lucide.createIcons();

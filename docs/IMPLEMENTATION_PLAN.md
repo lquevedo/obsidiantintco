@@ -63,8 +63,8 @@ Build out every section in `index.html` with semantic markup, correct heading hi
 | 8 | **Quote Form** | `#quote` | Form fields per wireframe (name, phone, email, vehicle type, package interest, windows needed, message), submit button, contact info block beside/above form |
 | 9 | **Footer** | — | NAP (name, address, phone), nav links, copyright, social links if applicable |
 
-- [ ] Hero section built
-- [ ] Why Choose Us section built
+- [x] Hero section built
+- [x] Why Choose Us section built
 - [ ] Packages section built
 - [ ] Carbon vs Ceramic section built
 - [ ] How It Works section built
