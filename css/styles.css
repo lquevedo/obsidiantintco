@@ -186,6 +186,114 @@ ul[role="list"] {
   color: var(--color-accent);
 }
 
+/* ============================================================
+   Buttons  (shared token — used by Hero + other sections)
+   ============================================================ */
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.75rem;
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  border-radius: var(--radius);
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  min-height: 44px;
+  text-align: center;
+}
+
+.btn--primary {
+  background-color: var(--color-accent);
+  color: #fff;
+  border-color: var(--color-accent);
+}
+
+.btn--primary:hover,
+.btn--primary:focus-visible {
+  background-color: transparent;
+  color: var(--color-accent);
+}
+
+.btn--outline {
+  background-color: transparent;
+  color: var(--color-text);
+  border-color: var(--color-text);
+}
+
+.btn--outline:hover,
+.btn--outline:focus-visible {
+  background-color: var(--color-text);
+  color: var(--color-bg);
+}
+
+/* ============================================================
+   Hero  (Phase 2c — step 1)
+   ============================================================ */
+.hero {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  padding-block-start: var(--nav-height);
+
+  /* Placeholder dark background until real hero image is added */
+  background-color: var(--color-surface);
+  background-image: url('../images/hero/hero-bg.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.65) 0%,
+    rgba(0, 0, 0, 0.45) 100%
+  );
+}
+
+.hero__content {
+  position: relative;
+  z-index: 1;
+  padding-block: var(--space-3xl);
+  max-width: 720px;
+}
+
+.hero__heading {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: var(--color-text);
+  margin-block-end: var(--space-lg);
+}
+
+.hero__subheading {
+  font-size: clamp(1rem, 2.5vw, 1.2rem);
+  font-weight: 600;
+  color: var(--color-text);
+  margin-block-end: var(--space-md);
+  max-width: 60ch;
+}
+
+.hero__body {
+  font-size: 1rem;
+  color: var(--color-text-muted);
+  max-width: 58ch;
+  margin-block-end: var(--space-xl);
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  align-items: center;
+}
+
 /* Desktop layout — single breakpoint */
 @media (min-width: 768px) {
   .nav__hamburger {
