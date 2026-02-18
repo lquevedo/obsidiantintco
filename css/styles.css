@@ -178,7 +178,8 @@ ul[role="list"] {
 }
 
 .nav__link:hover,
-.nav__link:focus-visible {
+.nav__link:focus-visible,
+.nav__link--active {
   color: var(--color-accent);
 }
 
@@ -982,6 +983,17 @@ ul[role="list"] {
 .form-submit {
   align-self: flex-start;
   min-width: 220px;
+}
+
+.form-error {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--color-accent);
+  margin-block-start: var(--space-xs);
+}
+
+.form-input[aria-invalid="true"] {
+  border-color: var(--color-accent);
 }
 
 /* ============================================================
