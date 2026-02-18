@@ -127,13 +127,13 @@ Minimal vanilla JS — no frameworks.
 
 Wire the quote form to a third-party service so submissions reach the business inbox.
 
-- [ ] Create a Web3Forms account (or Formspree as fallback)
-- [ ] Get the access key and add it as a hidden `<input>` in the form
-- [ ] Set the form `action` to the Web3Forms endpoint
-- [ ] Set the submission destination email (domain email, e.g. `quotes@obsidiantintco.com` — confirm with owner)
-- [ ] Add honeypot / spam protection field (Web3Forms provides this)
-- [ ] Test: submit the form and confirm the email arrives
-- [ ] Add a success/thank-you message or redirect after submission
+- [x] Create a Web3Forms account (or Formspree as fallback)
+- [x] Get the access key and add it as a hidden `<input>` in the form
+- [x] Set the form `action` to the Web3Forms endpoint
+- [x] Set the submission destination email (domain email, e.g. `quotes@obsidiantintco.com` — confirm with owner)
+- [x] Add honeypot / spam protection field (Web3Forms provides this)
+- [x] Test: submit the form and confirm the email arrives
+- [x] Add a success/thank-you message or redirect after submission
 
 ---
 

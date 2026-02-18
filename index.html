@@ -477,7 +477,13 @@
         </div>
 
         <!-- Form -->
-        <form class="quote-form" name="quote-request" novalidate>
+        <form class="quote-form" name="quote-request" action="https://api.web3forms.com/submit" method="POST" novalidate>
+          <input type="hidden" name="access_key" value="9e03f2b1-6216-4350-b2d9-2169553d79ea">
+          <input type="hidden" name="to" value="alex@obsidiantint.co">
+          <input type="hidden" name="subject" value="New Quote Request — Obsidian Tint Co.">
+          <input type="hidden" name="redirect" value="false">
+          <!-- Honeypot spam protection -->
+          <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" aria-hidden="true">
 
           <div class="form-row">
             <div class="form-group">

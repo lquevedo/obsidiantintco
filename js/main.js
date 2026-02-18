@@ -72,14 +72,16 @@ const sectionObserver = new IntersectionObserver(entries => {
 
 sections.forEach(section => sectionObserver.observe(section));
 
-/* ── Quote form: client-side validation ──────────────────────
-   Required fields: name, phone. Shows inline error messages.  */
+/* ── Quote form: validation + Web3Forms submission ───────────
+   Required fields: name, phone. Submits via fetch (no redirect). */
 const quoteForm = document.querySelector('.quote-form');
 
 if (quoteForm) {
-  quoteForm.addEventListener('submit', e => {
-    let valid = true;
+  const submitBtn = quoteForm.querySelector('.form-submit');
 
+  /* Client-side validation helper */
+  function validateForm() {
+    let valid = true;
     ['name', 'phone'].forEach(fieldName => {
       const input    = quoteForm.querySelector(`[name="${fieldName}"]`);
       const existing = input.parentElement.querySelector('.form-error');
@@ -98,9 +100,8 @@ if (quoteForm) {
         input.removeAttribute('aria-invalid');
       }
     });
-
-    if (!valid) e.preventDefault();
-  });
+    return valid;
+  }
 
   /* Clear error state on input */
   quoteForm.querySelectorAll('.form-input').forEach(input => {
@@ -109,5 +110,46 @@ if (quoteForm) {
       const error = input.parentElement.querySelector('.form-error');
       if (error) error.remove();
     });
+  });
+
+  /* Show result message below the form */
+  function showFormMessage(type, text) {
+    const existing = quoteForm.querySelector('.form-message');
+    if (existing) existing.remove();
+    const msg = document.createElement('p');
+    msg.className   = `form-message form-message--${type}`;
+    msg.textContent = text;
+    quoteForm.appendChild(msg);
+  }
+
+  /* Async submit */
+  quoteForm.addEventListener('submit', async e => {
+    e.preventDefault();
+    if (!validateForm()) return;
+
+    submitBtn.disabled    = true;
+    submitBtn.textContent = 'Sending…';
+
+    try {
+      const data     = new FormData(quoteForm);
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        body:   data,
+      });
+      const result = await response.json();
+
+      if (result.success) {
+        quoteForm.reset();
+        showFormMessage('success', "Thanks! We received your request and will be in touch shortly.");
+        submitBtn.textContent = 'Send My Quote Request';
+      } else {
+        throw new Error(result.message || 'Submission failed');
+      }
+    } catch {
+      showFormMessage('error', "Something went wrong. Please try again or call us directly.");
+      submitBtn.textContent = 'Send My Quote Request';
+    } finally {
+      submitBtn.disabled = false;
+    }
   });
 }
