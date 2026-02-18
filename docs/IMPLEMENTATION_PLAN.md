@@ -38,16 +38,16 @@ Set up the file structure, external dependencies, and local dev environment.
 Build out every section in `index.html` with semantic markup, correct heading hierarchy, and anchor IDs. Use placeholder text/images where real content isn't available yet.
 
 ### 2a. Head & Meta
-- [ ] `<title>` — `Car Window Tinting in Charlotte, NC | Obsidian Tint Co.`
-- [ ] `<meta name="description">` — 130–160 chars, includes Charlotte + CTA
-- [ ] Open Graph tags (`og:title`, `og:description`, `og:image`)
-- [ ] Canonical link (`<link rel="canonical">` — placeholder URL until domain is set)
-- [ ] LocalBusiness JSON-LD schema block (template from `SEO_STRATEGY.md` §8.1)
+- [x] `<title>` — `Car Window Tinting in Charlotte, NC | Obsidian Tint Co.`
+- [x] `<meta name="description">` — 130–160 chars, includes Charlotte + CTA
+- [x] Open Graph tags (`og:title`, `og:description`, `og:image`)
+- [x] Canonical link (`<link rel="canonical">` — placeholder URL until domain is set)
+- [x] LocalBusiness JSON-LD schema block (template from `SEO_STRATEGY.md` §8.1)
 
 ### 2b. Navigation
-- [ ] Sticky/fixed top nav with logo + anchor links: `#hero`, `#why-us`, `#packages`, `#reviews`, `#quote`
-- [ ] Mobile hamburger menu (markup + toggle button; JS wired in Phase 4)
-- [ ] "Call Now" button in nav (tap-to-call `<a href="tel:">`, phone number TBD)
+- [x] Sticky/fixed top nav with logo + anchor links: `#hero`, `#why-us`, `#packages`, `#reviews`, `#quote`
+- [x] Mobile hamburger menu (markup + toggle button; JS wired in Phase 4)
+- [x] "Call Now" button in nav (tap-to-call `<a href="tel:">`, phone number TBD)
 
 ### 2c. Sections (in page order)
 

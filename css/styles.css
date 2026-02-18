@@ -1,2 +1,222 @@
 /* Obsidian Tint Co. — styles.css */
-/* Styles will be added in Phase 3 */
+
+/* ============================================================
+   CSS Custom Properties
+   (Brand palette, typography, spacing — finalize in Phase 3)
+   ============================================================ */
+:root {
+  /* Colors — placeholders, confirm with owner */
+  --color-bg:          #0d0d0d;
+  --color-surface:     #1a1a1a;
+  --color-accent:      #E5383B;
+  --color-text:        #f0f0f0;
+  --color-text-muted:  #a0a0a0;
+  --color-border:      #2e2e2e;
+
+  /* Typography */
+  --font-heading: 'Montserrat', sans-serif;
+  --font-body:    'Open Sans', sans-serif;
+
+  /* Spacing scale */
+  --space-xs:  0.25rem;
+  --space-sm:  0.5rem;
+  --space-md:  1rem;
+  --space-lg:  1.5rem;
+  --space-xl:  2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 5rem;
+
+  /* Layout */
+  --container-max: 1100px;
+  --nav-height:    68px;
+  --radius:        4px;
+}
+
+/* ============================================================
+   Reset / Base
+   ============================================================ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul[role="list"] {
+  list-style: none;
+}
+
+/* ============================================================
+   Utility
+   ============================================================ */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--space-lg);
+}
+
+/* ============================================================
+   Navigation  (Phase 2b)
+   ============================================================ */
+.site-header {
+  position: fixed;
+  inset-block-start: 0;
+  inset-inline: 0;
+  z-index: 100;
+  height: var(--nav-height);
+  background-color: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--space-lg);
+}
+
+/* Logo */
+.nav__logo {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.1rem;
+  letter-spacing: 0.02em;
+  color: var(--color-text);
+  white-space: nowrap;
+}
+
+/* Hamburger button */
+.nav__hamburger {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 44px;
+  height: 44px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: var(--space-sm);
+}
+
+.nav__hamburger-bar {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background-color: var(--color-text);
+  border-radius: 2px;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+/* Hamburger → X when open */
+.nav__hamburger[aria-expanded="true"] .nav__hamburger-bar:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+.nav__hamburger[aria-expanded="true"] .nav__hamburger-bar:nth-child(2) {
+  opacity: 0;
+}
+.nav__hamburger[aria-expanded="true"] .nav__hamburger-bar:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* Mobile menu — hidden by default */
+.nav__menu {
+  display: none;
+  flex-direction: column;
+  gap: 0;
+  position: absolute;
+  inset-block-start: var(--nav-height);
+  inset-inline: 0;
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  padding-block: var(--space-md);
+}
+
+.nav__menu.is-open {
+  display: flex;
+}
+
+.nav__link,
+.nav__cta {
+  display: block;
+  padding: var(--space-md) var(--space-lg);
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.nav__link {
+  color: var(--color-text);
+  transition: color 0.2s ease;
+}
+
+.nav__link:hover,
+.nav__link:focus-visible {
+  color: var(--color-accent);
+}
+
+.nav__cta {
+  color: var(--color-accent);
+}
+
+/* Desktop layout — single breakpoint */
+@media (min-width: 768px) {
+  .nav__hamburger {
+    display: none;
+  }
+
+  .nav__menu {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: var(--space-xs);
+    position: static;
+    background: none;
+    border: none;
+    padding-block: 0;
+  }
+
+  .nav__link,
+  .nav__cta {
+    padding: var(--space-sm) var(--space-md);
+  }
+
+  .nav__cta {
+    border: 1px solid var(--color-accent);
+    border-radius: var(--radius);
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .nav__cta:hover,
+  .nav__cta:focus-visible {
+    background-color: var(--color-accent);
+    color: var(--color-bg);
+  }
+}
