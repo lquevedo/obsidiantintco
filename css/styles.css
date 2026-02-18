@@ -984,6 +984,74 @@ ul[role="list"] {
   min-width: 220px;
 }
 
+/* ============================================================
+   Footer  (Phase 2c — step 9)
+   ============================================================ */
+.site-footer {
+  background-color: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+}
+
+.site-footer__inner {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-2xl);
+  padding-block: var(--space-2xl);
+}
+
+.site-footer__logo {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-block-end: var(--space-lg);
+}
+
+.site-footer__nap {
+  font-style: normal;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+.site-footer__nap a {
+  color: var(--color-text-muted);
+  transition: color 0.2s ease;
+}
+
+.site-footer__nap a:hover,
+.site-footer__nap a:focus-visible {
+  color: var(--color-accent);
+}
+
+.site-footer__nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.site-footer__nav a {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  transition: color 0.2s ease;
+}
+
+.site-footer__nav a:hover,
+.site-footer__nav a:focus-visible {
+  color: var(--color-accent);
+}
+
+.site-footer__bottom {
+  border-top: 1px solid var(--color-border);
+  padding-block: var(--space-lg);
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
 /* Desktop layout — single breakpoint */
 @media (min-width: 768px) {
   .nav__hamburger {
@@ -1058,6 +1126,10 @@ ul[role="list"] {
   }
 
   .form-row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .site-footer__inner {
     grid-template-columns: 1fr 1fr;
   }
 }
