@@ -713,6 +713,87 @@ ul[role="list"] {
   opacity: 0.6;
 }
 
+/* ============================================================
+   Service Area  (Phase 2c — step 7)
+   ============================================================ */
+.service-area {
+  padding-block: var(--space-3xl);
+  background-color: var(--color-surface);
+}
+
+.service-area__layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-2xl);
+  align-items: start;
+}
+
+.service-area__intro {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  margin-block-end: var(--space-lg);
+}
+
+.service-area__cities {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-sm) var(--space-lg);
+  margin-block-end: var(--space-lg);
+}
+
+.service-area__cities li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: 0.95rem;
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.service-area__cities svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  stroke: var(--color-accent);
+}
+
+.service-area__note {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  margin-block-end: var(--space-xl);
+}
+
+.service-area__map-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+  min-height: 320px;
+  background-color: var(--color-bg);
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius);
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+  text-align: center;
+  padding: var(--space-xl);
+}
+
+.service-area__map-placeholder svg {
+  width: 40px;
+  height: 40px;
+  stroke: var(--color-border);
+}
+
+/* When a real <iframe> embed replaces the placeholder */
+.service-area__map iframe {
+  display: block;
+  width: 100%;
+  min-height: 320px;
+  border: none;
+  border-radius: var(--radius);
+}
+
 /* Desktop layout — single breakpoint */
 @media (min-width: 768px) {
   .nav__hamburger {
@@ -776,6 +857,10 @@ ul[role="list"] {
 
   .reviews__grid {
     grid-template-columns: repeat(3, 1fr);
+  }
+
+  .service-area__layout {
+    grid-template-columns: 1fr 1fr;
   }
 }
 
