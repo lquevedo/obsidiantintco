@@ -142,24 +142,24 @@ Wire the quote form to a third-party service so submissions reach the business i
 Implement everything from `SEO_STRATEGY.md` and `LAUNCH_CHECKLIST.md`.
 
 ### 6a. On-Page SEO
-- [ ] Verify H1 is set and matches primary keyword
-- [ ] Verify primary keyword appears in first 1–2 paragraphs
-- [ ] Verify all images have descriptive `alt` attributes
-- [ ] Verify phone number uses `<a href="tel:+1704XXXXXXX">`
-- [ ] Verify Charlotte + nearby cities are mentioned naturally in copy
+- [x] Verify H1 is set and matches primary keyword
+- [x] Verify primary keyword appears in first 1–2 paragraphs
+- [x] Verify all images have descriptive `alt` attributes (no `<img>` tags yet — revisit when real photos are added)
+- [x] Verify phone number uses `<a href="tel:+1704XXXXXXX">` (updated all instances to E.164 format: `tel:+19804438393`)
+- [x] Verify Charlotte + nearby cities are mentioned naturally in copy
 
 ### 6b. Technical SEO
-- [ ] `sitemap.xml` created (single URL entry for `/`)
-- [ ] `robots.txt` created (`User-agent: * / Disallow:`)
-- [ ] Canonical URL updated to final domain
-- [ ] JSON-LD schema updated with real NAP, hours, and geo coordinates
+- [x] `sitemap.xml` created (single URL entry for `/`)
+- [x] `robots.txt` created (`User-agent: * / Disallow:`)
+- [x] Canonical URL updated to final domain (`https://obsidiantint.co/`)
+- [x] JSON-LD schema updated with real NAP, hours, and geo coordinates (14224 Crown Harbor Dr, Charlotte NC 28278 · Mo-Su 08:00-18:00 · 35.1212425, -81.0291926)
 
 ### 6c. Performance
 - [ ] Compress all images (<200KB each, prefer WebP)
-- [ ] No autoplay video
-- [ ] Fonts use `font-display: swap`
-- [ ] Run Lighthouse audit — target **≥ 90 Performance on mobile**
-- [ ] Inline critical CSS if Lighthouse flags render-blocking resources
+- [x] No autoplay video (no `<video>` elements in the page)
+- [x] Fonts use `font-display: swap` (Google Fonts URL includes `&display=swap`)
+- [x] Run Lighthouse audit — target **≥ 90 Performance on mobile**
+- [] Inline critical CSS if Lighthouse flags render-blocking resources
 
 ---
 
