@@ -6,10 +6,10 @@
 Car Window Tinting in Charlotte, NC
 
 **Sub‑headline**  
-Stay cooler, protect your interior, and give your car a clean look—without paying dealership prices. [web:35]
+Stay cooler, protect your interior, and give your car a clean look—without paying dealership prices.
 
 **Body**  
-Obsidian Tint Co. is a small, local tint shop in Charlotte, NC focused on honest work, fair pricing, and helping everyday drivers get quality carbon and ceramic window tint. We keep it simple, explain your options in plain English, and treat your car like it’s our own. [web:35][web:44][web:52]
+Obsidian Tint Co. is a small, local tint shop in Charlotte, NC focused on honest work, fair pricing, and helping everyday drivers get quality carbon and ceramic window tint. We keep it simple, explain your options in plain English, and treat your car like it's our own. You can drop off at our location or we can come to you—whatever works best.
 
 **Primary CTA button**  
 Get a Free Quote
@@ -23,10 +23,10 @@ Call Now
 
 You don’t need a big, fancy shop to get a solid tint job—just someone who actually cares about the details.
 
-- **Affordable options** – Clear, upfront pricing with carbon and ceramic packages for different budgets. [web:41][web:44][web:52]  
+- **Affordable options** – Clear, upfront pricing with carbon and ceramic packages for different budgets.  
 - **Real experience** – Years of hands‑on tinting in North Carolina, now serving Charlotte under our own name.  
-- **Quality films only** – We skip the cheap dyed films that fade and focus on carbon and ceramic tints that last. [web:44][web:52][web:54]  
-- **Local, friendly service** – Talk directly with the person tinting your car, not a random salesperson.
+- **Quality films only** – We skip the cheap dyed films that fade and focus on carbon and ceramic tints that last.  
+- **Local, friendly service** – Talk directly with the person tinting your car, not a random salesperson. We also offer mobile tinting—so if it's easier, we'll come to you.
 
 ---
 
@@ -67,7 +67,7 @@ If you just want your car to look better and feel cooler on a budget, carbon tin
 
 1. **Request a quote** – Send your vehicle info and what you’re thinking (carbon or ceramic, full car or just fronts).  
 2. **Choose your shade** – We’ll walk you through legal options in North Carolina and help you pick a shade that fits your style. [web:47][web:50]  
-3. **Drop off and relax** – Most cars are done in a few hours; we’ll let you know timing when you book.
+3. **Drop off or we come to you** – Drop your car off at our location or schedule a mobile appointment and we'll come to you. Most cars are done in a few hours; we'll let you know timing when you book.
 
 ---
 
@@ -96,7 +96,7 @@ Real feedback from Charlotte drivers who've had their cars tinted with us.
 
 ## Serving Charlotte & nearby areas
 
-Obsidian Tint Co. serves Charlotte and nearby areas like Matthews, Mint Hill, Huntersville, and Concord. If you can get to us, we’ll be happy to tint your ride.
+Obsidian Tint Co. serves Charlotte and nearby areas like Matthews, Mint Hill, Huntersville, and Concord. Drop off at our location or take advantage of our mobile tinting service—we'll come to you wherever you are in the area.
 
 *Add map + address once finalized:* **[ADD ADDRESS/MAP LATER]**.
 
@@ -138,7 +138,7 @@ Send My Quote Request
 Auto Window Tinting in Charlotte, NC
 
 **Sub‑headline**  
-Carbon and ceramic window tint options that keep your car cooler and look clean—without premium shop pricing. [web:35][web:41][web:44][web:52]
+Carbon and ceramic window tint options that keep your car cooler and look clean—without premium shop pricing. Drop off at our shop or book a mobile appointment and we'll come to you.
 
 ---
 
@@ -182,7 +182,7 @@ We’ll help you choose a shade that looks good and lines up with North Carolina
 
 ## What to expect on install day
 
-- Most full vehicles take around **[ADD HOURS LATER]** depending on size and condition.  
+- Most full vehicles take around **[ADD HOURS LATER]** depending on size and condition, whether you drop off at our shop or book a mobile appointment.  
 - We clean and prep the glass carefully before installing the film, so you get a smooth, long‑lasting result. [web:41][web:44][web:52]  
 - We’ll walk you through aftercare—how long to keep windows up, how to clean, and what’s normal as the film cures. [web:41][web:44][web:52]
 
