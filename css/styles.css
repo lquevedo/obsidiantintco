@@ -103,12 +103,14 @@ ul[role="list"] {
 
 /* Logo */
 .nav__logo {
-  font-family: var(--font-heading);
-  font-weight: 700;
-  font-size: 1.1rem;
-  letter-spacing: 0.02em;
-  color: var(--color-text);
-  white-space: nowrap;
+  display: flex;
+  align-items: center;
+}
+
+.nav__logo-img {
+  height: 100px;
+  width: auto;
+  display: block;
 }
 
 /* Hamburger button */
@@ -239,9 +241,12 @@ ul[role="list"] {
   align-items: center;
   padding-block-start: var(--nav-height);
 
-  /* Placeholder dark background until real hero image is added */
   background-color: var(--color-surface);
-  background-image: url('../images/hero/hero-bg.jpg');
+  background-image: url('../images/hero/hero.webp');
+  background-image: image-set(
+    url('../images/hero/hero.webp') type('image/webp'),
+    url('../images/hero/hero.jpg') type('image/jpeg')
+  );
   background-size: cover;
   background-position: center;
 }
@@ -261,6 +266,7 @@ ul[role="list"] {
   z-index: 1;
   padding-block: var(--space-3xl);
   max-width: 720px;
+  background-color: rgba(0, 0, 0, 0.85);
 }
 
 .hero__heading {
@@ -1030,12 +1036,10 @@ ul[role="list"] {
   padding-block: var(--space-2xl);
 }
 
-.site-footer__logo {
+.site-footer__logo-img {
+  height: 120px;
+  width: auto;
   display: block;
-  font-family: var(--font-heading);
-  font-size: 1.1rem;
-  font-weight: 700;
-  color: var(--color-text);
   margin-block-end: var(--space-lg);
 }
 
