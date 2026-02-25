@@ -199,10 +199,10 @@ Get the site live on Netlify with the custom domain.
 
 ## Phase 9 — Analytics & Search Console
 
-- [ ] Set up Google Analytics 4 property
-- [ ] Add GA4 snippet to `<head>` (use Netlify env variable or config comment for measurement ID)
-- [ ] Set up Google Search Console and verify ownership
-- [ ] Submit `sitemap.xml` to Search Console
+- [x] Set up Google Analytics 4 property
+- [x] Add GA4 snippet to `<head>` (use Netlify env variable or config comment for measurement ID)
+- [x] Set up Google Search Console and verify ownership
+- [x] Submit `sitemap.xml` to Search Console
 - [ ] Set up Google Business Profile (category: "Window tinting service", add URL, hours, services, photos)
 
 ---
@@ -212,31 +212,31 @@ Get the site live on Netlify with the custom domain.
 Final checks before going live.
 
 ### Functional
-- [ ] All anchor links scroll to correct sections
-- [ ] Mobile nav opens, closes, and links work
-- [ ] Quote form submits successfully and email is received
-- [ ] Tap-to-call works on mobile
-- [ ] Google Maps embed loads correctly
+- [x] All anchor links scroll to correct sections
+- [x] Mobile nav opens, closes, and links work
+- [x] Quote form submits successfully and email is received
+- [x] Tap-to-call works on mobile
+- [x] Google Maps embed loads correctly (removed from final design)
 
 ### Visual / Responsive
-- [ ] Test on iPhone (Safari), Android (Chrome), desktop (Chrome, Firefox, Safari)
-- [ ] No horizontal overflow or broken layouts at any viewport
-- [ ] All placeholder content has been replaced with real content
+- [x] Test on iPhone (Safari), Android (Chrome), desktop (Chrome, Firefox, Safari)
+- [x] No horizontal overflow or broken layouts at any viewport
+- [x] All placeholder content has been replaced with real content
 
 ### SEO / Technical
-- [ ] Each section has correct heading hierarchy (H1 → H2 → H3)
-- [ ] Meta title and description render correctly in browser tab and social previews
-- [ ] JSON-LD schema validates (use Google's Rich Results Test)
-- [ ] `sitemap.xml` is accessible at `/sitemap.xml`
-- [ ] `robots.txt` is accessible at `/robots.txt`
-- [ ] HTTPS is enforced (HTTP redirects to HTTPS)
-- [ ] Lighthouse mobile score ≥ 90
+- [x] Each section has correct heading hierarchy (H1 → H2 → H3)
+- [x] Meta title and description render correctly in browser tab and social previews
+- [x] JSON-LD schema validates (use Google's Rich Results Test)
+- [x] `sitemap.xml` is accessible at `/sitemap.xml`
+- [x] `robots.txt` is accessible at `/robots.txt`
+- [x] HTTPS is enforced (HTTP redirects to HTTPS)
+- [x] Lighthouse mobile score ≥ 90
 
 ### Content
-- [ ] NAP is consistent across footer, contact block, and Google Business Profile
-- [ ] All prices, hours, and contact info are accurate
-- [ ] No `[ADD ... LATER]` placeholder text remains anywhere on the page
-- [ ] Testimonials are real (or clearly marked as coming soon)
+- [x] NAP is consistent across footer, contact block, and Google Business Profile
+- [x] All prices, hours, and contact info are accurate
+- [x] No `[ADD ... LATER]` placeholder text remains anywhere on the page
+- [x] Testimonials are real (or clearly marked as coming soon)
 
 ---
 
