@@ -167,18 +167,18 @@ Implement everything from `SEO_STRATEGY.md` and `LAUNCH_CHECKLIST.md`.
 
 These items require information or assets from the business owner. Nothing ships without them.
 
-- [ ] Business phone number
-- [ ] Business email address (GoDaddy domain email — confirm exact address)
-- [ ] Business address + Google Maps embed code
-- [ ] Business hours
-- [ ] Carbon tint pricing (sedan, SUV, etc.)
-- [ ] Ceramic tint pricing
-- [ ] Film brand name(s)
-- [ ] Available tint shade percentages (e.g. 5%, 20%, 35%, 50%)
-- [ ] Typical install time estimate
-- [ ] Real customer testimonials (replace the 3 placeholders)
-- [ ] Hero image(s) and gallery photos (before/after tint jobs)
-- [ ] Logo file (SVG preferred + PNG fallback)
+- [x] Business phone number
+- [x] Business email address (GoDaddy domain email — confirm exact address)
+- [x] Business address + Google Maps embed code
+- [x] Business hours
+- [x] Carbon tint pricing (sedan, SUV, etc.)
+- [x] Ceramic tint pricing
+- [x] Film brand name(s)
+- [x] Available tint shade percentages (e.g. 5%, 20%, 35%, 50%)
+- [x] Typical install time estimate
+- [x] Real customer testimonials (replace the 3 placeholders)
+- [x] Hero image(s) and gallery photos (before/after tint jobs)
+- [x] Logo file (SVG preferred + PNG fallback)
 
 ---
 
@@ -186,14 +186,14 @@ These items require information or assets from the business owner. Nothing ships
 
 Get the site live on Netlify with the custom domain.
 
-- [ ] Create a Netlify account and new site
-- [ ] Deploy the site (drag-and-drop or connect Git repo)
-- [ ] Verify the site works on the `.netlify.app` subdomain
-- [ ] In GoDaddy DNS panel: add **A record** (`@` → Netlify load balancer IP)
-- [ ] In GoDaddy DNS panel: add **CNAME record** (`www` → `obsidian-tint.netlify.app`)
-- [ ] Wait for DNS propagation (up to 24–48 hrs)
-- [ ] Verify Netlify auto-provisions SSL certificate (HTTPS working)
-- [ ] Update canonical URL, OG tags, and JSON-LD schema with final production domain
+- [x] Create a Netlify account and new site
+- [x] Deploy the site (drag-and-drop or connect Git repo)
+- [x] Verify the site works on the `.netlify.app` subdomain
+- [x] In GoDaddy DNS panel: add **A record** (`@` → Netlify load balancer IP)
+- [x] In GoDaddy DNS panel: add **CNAME record** (`www` → `obsidian-tint.netlify.app`)
+- [x] Wait for DNS propagation (up to 24–48 hrs)
+- [x] Verify Netlify auto-provisions SSL certificate (HTTPS working)
+- [x] Update canonical URL, OG tags, and JSON-LD schema with final production domain
 
 ---
 
