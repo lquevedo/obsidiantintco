@@ -2,10 +2,9 @@
 
 /* ============================================================
    CSS Custom Properties
-   (Brand palette, typography, spacing — finalize in Phase 3)
    ============================================================ */
 :root {
-  /* Colors — placeholders, confirm with owner */
+  /* Colors */
   --color-bg:          #0d0d0d;
   --color-surface:     #1a1a1a;
   --color-accent:      #E5383B;
@@ -768,37 +767,6 @@ ul[role="list"] {
   font-size: 0.9rem;
   color: var(--color-text-muted);
   margin-block-end: var(--space-xl);
-}
-
-.service-area__map-placeholder {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: var(--space-md);
-  min-height: 320px;
-  background-color: var(--color-bg);
-  border: 1px dashed var(--color-border);
-  border-radius: var(--radius);
-  color: var(--color-text-muted);
-  font-size: 0.85rem;
-  text-align: center;
-  padding: var(--space-xl);
-}
-
-.service-area__map-placeholder svg {
-  width: 40px;
-  height: 40px;
-  stroke: var(--color-border);
-}
-
-/* When a real <iframe> embed replaces the placeholder */
-.service-area__map iframe {
-  display: block;
-  width: 100%;
-  min-height: 320px;
-  border: none;
-  border-radius: var(--radius);
 }
 
 /* ============================================================
