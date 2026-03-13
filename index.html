@@ -56,6 +56,64 @@
   }
   </script>
 
+  <!-- FAQPage JSON-LD Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What are the window tint laws in North Carolina?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "North Carolina law requires front side windows to allow at least 35% of light through (35% VLT). Rear side windows and the rear window also require 35% VLT or higher. Non-reflective tint is allowed on the windshield above the AS-1 line. Medical exemptions exist for certain conditions."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long does window tinting take?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Most sedans and coupes take 2–3 hours. SUVs and trucks with more glass can take 3–4 hours. The exact time depends on your vehicle and whether you're doing a full car or partial package."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Carbon vs. ceramic tint — which should I get?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Carbon tint is the best value for most drivers. It gives you a clean matte look, good heat and glare reduction, and strong UV protection at a fair price. Ceramic tint is worth the upgrade if you park outside all day, hate summer heat, or want the longest-lasting film available — it rejects significantly more heat and infrared radiation."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will window tint mess with my phone signal, GPS, or radio?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Both carbon and ceramic films contain no metal, so they won't interfere with your phone signal, GPS, radar detectors, or radio reception."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long does window tint last?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Quality carbon tint typically lasts 5–10 years. Ceramic tint can last 10 years or more with proper care. Cheap dyed films fade much faster — often within 2–3 years."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I care for new window tint?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Keep your windows rolled up for at least 3–4 days after installation to let the film cure properly. You may notice slight haziness or small water bubbles during this period — that's normal and will clear up. When cleaning, use a soft microfiber cloth and an ammonia-free cleaner."
+        }
+      }
+    ]
+  }
+  </script>
+
   <!-- Google Fonts: Montserrat + Open Sans (non-render-blocking) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -412,6 +470,60 @@
     </div>
   </section>
 
+  <!-- FAQ -->
+  <section id="faq" class="faq" aria-labelledby="faq-heading">
+    <div class="container">
+      <h2 id="faq-heading" class="section-heading">Frequently Asked Questions</h2>
+      <p class="section-subheading">Common questions about window tinting in Charlotte.</p>
+
+      <div class="faq__list">
+
+        <details class="faq__item">
+          <summary class="faq__question">What are the window tint laws in North Carolina?</summary>
+          <div class="faq__answer">
+            <p>North Carolina law requires front side windows to allow at least 35% of light through (35% VLT). Rear side windows and the rear window also require 35% VLT or higher. Non-reflective tint is allowed on the windshield above the AS-1 line. Medical exemptions exist for certain conditions.</p>
+          </div>
+        </details>
+
+        <details class="faq__item">
+          <summary class="faq__question">How long does window tinting take?</summary>
+          <div class="faq__answer">
+            <p>Most sedans and coupes take 2–3 hours. SUVs and trucks with more glass can take 3–4 hours. We'll give you a more specific time estimate when you book — it depends on your vehicle and whether you're doing a full car or partial package.</p>
+          </div>
+        </details>
+
+        <details class="faq__item">
+          <summary class="faq__question">Carbon vs. ceramic tint — which should I get?</summary>
+          <div class="faq__answer">
+            <p>Carbon tint is the best value for most drivers. It gives you a clean matte look, good heat and glare reduction, and strong UV protection at a fair price. Ceramic tint is worth the upgrade if you park outside all day, hate summer heat, or want the longest-lasting film available — it rejects significantly more heat and infrared radiation. When in doubt, we're happy to walk you through the options when you get a quote.</p>
+          </div>
+        </details>
+
+        <details class="faq__item">
+          <summary class="faq__question">Will window tint mess with my phone signal, GPS, or radio?</summary>
+          <div class="faq__answer">
+            <p>No. Both our carbon and ceramic films contain no metal, so they won't interfere with your phone signal, GPS, radar detectors, or radio reception. Older metallic tints can cause interference, but we only use non-metallic films.</p>
+          </div>
+        </details>
+
+        <details class="faq__item">
+          <summary class="faq__question">How long does window tint last?</summary>
+          <div class="faq__answer">
+            <p>Quality carbon tint typically lasts 5–10 years. Ceramic tint can last 10 years or more with proper care. Cheap dyed films fade much faster — often within 2–3 years — which is exactly why we don't use them. The films we install are built to hold up in the Carolina heat.</p>
+          </div>
+        </details>
+
+        <details class="faq__item">
+          <summary class="faq__question">How do I care for new window tint?</summary>
+          <div class="faq__answer">
+            <p>Keep your windows rolled up for at least 3–4 days after installation to let the film cure properly. You may notice slight haziness or small water bubbles during this period — that's normal and will clear up. When cleaning, use a soft microfiber cloth and an ammonia-free cleaner. Avoid anything abrasive on the inside of your windows.</p>
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
   <!-- Service Area -->
   <section id="service-area" class="service-area" aria-labelledby="service-area-heading">
     <div class="container">
@@ -584,6 +696,7 @@
           <li><a href="#comparison">Carbon vs. Ceramic</a></li>
           <li><a href="#how-it-works">How It Works</a></li>
           <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#faq">FAQ</a></li>
           <li><a href="#service-area">Service Area</a></li>
           <li><a href="#quote">Get a Quote</a></li>
         </ul>

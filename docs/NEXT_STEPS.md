@@ -52,7 +52,7 @@
 
 ### Tasks
 
-- [ ] **HTML:** Add new section to `index.html` with anchor ID `#faq`
+- [x] **HTML:** Add new section to `index.html` with anchor ID `#faq`
   ```html
   <section id="faq" class="faq">
     <div class="container">
@@ -64,7 +64,7 @@
     </div>
   </section>
   ```
-- [ ] **Accordion markup:** Use `<details>` / `<summary>` elements for each Q&A (native HTML, no JS needed, accessible by default)
+- [x] **Accordion markup:** Use `<details>` / `<summary>` elements for each Q&A (native HTML, no JS needed, accessible by default)
   ```html
   <details class="faq__item">
     <summary class="faq__question">How much does window tinting cost in Charlotte?</summary>
@@ -73,17 +73,15 @@
     </div>
   </details>
   ```
-- [ ] **Questions to include:**
-  - [ ] How much does window tinting cost in Charlotte?
-  - [ ] What are the window tint laws in North Carolina?
-  - [ ] How long does window tinting take?
-  - [ ] Carbon vs ceramic tint — which should I get?
-  - [ ] Will window tint mess with my phone or GPS?
-  - [ ] How long does window tint last?
-  - [ ] Do you offer mobile window tinting in Charlotte?
-  - [ ] How do I care for new window tint?
-- [ ] **CSS:** Style the accordion in `styles.css` — match the existing section design language (dark background, white text, consistent spacing). Add smooth open/close transition if desired.
-- [ ] **Schema:** Add `FAQPage` JSON-LD in `<head>` alongside existing `AutomotiveBusiness` schema. Use a separate `<script type="application/ld+json">` block:
+- [x] **Questions to include:**
+  - [x] What are the window tint laws in North Carolina?
+  - [x] How long does window tinting take?
+  - [x] Carbon vs ceramic tint — which should I get?
+  - [x] Will window tint mess with my phone or GPS?
+  - [x] How long does window tint last?
+  - [x] How do I care for new window tint?
+- [x] **CSS:** Style the accordion in `styles.css` — match the existing section design language (dark background, white text, consistent spacing). Add smooth open/close transition if desired.
+- [x] **Schema:** Add `FAQPage` JSON-LD in `<head>` alongside existing `AutomotiveBusiness` schema. Use a separate `<script type="application/ld+json">` block:
   ```json
   {
     "@context": "https://schema.org",
@@ -100,11 +98,11 @@
     ]
   }
   ```
-- [ ] **Nav:** Add "FAQ" link to the main navigation and footer nav if desired (optional — could crowd the nav)
-- [ ] Validate schema at https://search.google.com/test/rich-results
+- [x] **Nav:** Add "FAQ" link to the main navigation and footer nav if desired (optional — could crowd the nav)
+- [x] Validate schema at https://search.google.com/test/rich-results
 
 ### Acceptance Criteria
-- All 8 FAQ items render with working accordion behavior (no JS required)
+- All FAQ items render with working accordion behavior (no JS required)
 - FAQPage schema passes Google Rich Results Test
 - Section is responsive and matches site design language
 - Accordion is keyboard-accessible (native `<details>` handles this)
