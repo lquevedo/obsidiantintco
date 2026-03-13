@@ -92,11 +92,11 @@ function isAnyOther() {
 function syncOtherField() {
   if (!otherGroup || !otherInput) return;
   if (isAnyOther()) {
-    otherGroup.removeAttribute('hidden');
-    otherInput.setAttribute('required', '');
+    otherGroup.hidden = false;
+    otherInput.required = true;
   } else {
-    otherGroup.setAttribute('hidden', '');
-    otherInput.removeAttribute('required');
+    otherGroup.hidden = true;
+    otherInput.required = false;
     otherInput.value = '';
   }
 }
@@ -112,7 +112,7 @@ function clearFieldError(el) {
 /* Helper: reset a <select> to its placeholder and disable it */
 function resetSelect(select, placeholder) {
   select.innerHTML = `<option value="" disabled selected>${placeholder}</option>`;
-  select.setAttribute('disabled', '');
+  select.disabled = true;
 }
 
 if (yearSelect && makeSelect && modelSelect) {
@@ -144,11 +144,11 @@ if (yearSelect && makeSelect && modelSelect) {
     makeOther.value = 'Other';
     makeOther.textContent = 'Other';
     makeSelect.appendChild(makeOther);
-    makeSelect.removeAttribute('disabled');
+    makeSelect.disabled = false;
   }
 
   /* ── Year change → enable Make, reset Model ── */
-  yearSelect.addEventListener('change', () => {
+  function handleYearChange() {
     if (yearSelect.value === 'Other') {
       resetSelect(makeSelect, 'Select make');
       resetSelect(modelSelect, 'Select model');
@@ -158,17 +158,19 @@ if (yearSelect && makeSelect && modelSelect) {
     }
     syncOtherField();
     clearFieldError(yearSelect);
-  });
+  }
+  yearSelect.addEventListener('change', handleYearChange);
+  yearSelect.addEventListener('input', handleYearChange);
 
   /* ── Make change → populate Model ── */
-  makeSelect.addEventListener('change', () => {
+  function handleMakeChange() {
     const make = makeSelect.value;
     resetSelect(modelSelect, 'Select model');
 
     if (make === 'Other') {
       /* Model stays disabled when make is "Other" */
     } else {
-      modelSelect.removeAttribute('disabled');
+      modelSelect.disabled = false;
       const models = (typeof VEHICLE_DATA !== 'undefined' && VEHICLE_DATA[make]) || [];
       models.forEach(model => {
         const opt = document.createElement('option');
@@ -183,13 +185,17 @@ if (yearSelect && makeSelect && modelSelect) {
     }
     syncOtherField();
     clearFieldError(makeSelect);
-  });
+  }
+  makeSelect.addEventListener('change', handleMakeChange);
+  makeSelect.addEventListener('input', handleMakeChange);
 
   /* ── Model change → sync "Other" field ── */
-  modelSelect.addEventListener('change', () => {
+  function handleModelChange() {
     syncOtherField();
     clearFieldError(modelSelect);
-  });
+  }
+  modelSelect.addEventListener('change', handleModelChange);
+  modelSelect.addEventListener('input', handleModelChange);
 }
 
 /* ── Quote form: validation + Web3Forms submission ───────────
