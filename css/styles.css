@@ -918,10 +918,18 @@ ul[role="list"] {
 .form-select:disabled {
   opacity: 0.45;
   cursor: not-allowed;
+  pointer-events: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
 }
 
-.form-group--other-vehicle[hidden] {
+.form-group--other-vehicle {
   display: none;
+}
+
+.form-group--other-vehicle:not([hidden]) {
+  display: block;
 }
 
 .form-textarea {

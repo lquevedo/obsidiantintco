@@ -92,10 +92,10 @@ function isAnyOther() {
 function syncOtherField() {
   if (!otherGroup || !otherInput) return;
   if (isAnyOther()) {
-    otherGroup.hidden = false;
+    otherGroup.removeAttribute('hidden');
     otherInput.setAttribute('required', '');
   } else {
-    otherGroup.hidden = true;
+    otherGroup.setAttribute('hidden', '');
     otherInput.removeAttribute('required');
     otherInput.value = '';
   }
@@ -112,7 +112,7 @@ function clearFieldError(el) {
 /* Helper: reset a <select> to its placeholder and disable it */
 function resetSelect(select, placeholder) {
   select.innerHTML = `<option value="" disabled selected>${placeholder}</option>`;
-  select.disabled = true;
+  select.setAttribute('disabled', '');
 }
 
 if (yearSelect && makeSelect && modelSelect) {
@@ -144,7 +144,7 @@ if (yearSelect && makeSelect && modelSelect) {
     makeOther.value = 'Other';
     makeOther.textContent = 'Other';
     makeSelect.appendChild(makeOther);
-    makeSelect.disabled = false;
+    makeSelect.removeAttribute('disabled');
   }
 
   /* ── Year change → enable Make, reset Model ── */
@@ -168,7 +168,7 @@ if (yearSelect && makeSelect && modelSelect) {
     if (make === 'Other') {
       /* Model stays disabled when make is "Other" */
     } else {
-      modelSelect.disabled = false;
+      modelSelect.removeAttribute('disabled');
       const models = (typeof VEHICLE_DATA !== 'undefined' && VEHICLE_DATA[make]) || [];
       models.forEach(model => {
         const opt = document.createElement('option');
