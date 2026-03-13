@@ -1096,10 +1096,17 @@ ul[role="list"] {
   list-style: none;
   user-select: none;
   transition: color 0.2s ease;
+  -webkit-appearance: none;
+  appearance: none;
 }
 
 .faq__question::-webkit-details-marker {
   display: none;
+}
+
+.faq__question::marker {
+  display: none;
+  content: '';
 }
 
 .faq__question::after {
