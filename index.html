@@ -1,14 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DXF92P4R8P"></script>
+  <!-- Google tag (gtag.js) - Deferred Loading -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-
     gtag('config', 'G-DXF92P4R8P');
+    
+    // Load GA after page is interactive
+    function loadGA() {
+      var script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://www.googletagmanager.com/gtag/js?id=G-DXF92P4R8P';
+      document.head.appendChild(script);
+    }
+    
+    // Use requestIdleCallback if available, otherwise setTimeout
+    if ('requestIdleCallback' in window) {
+      requestIdleCallback(loadGA);
+    } else {
+      setTimeout(loadGA, 2000);
+    }
   </script>
 
   <meta charset="UTF-8">
@@ -117,12 +130,18 @@
   <!-- Google Fonts: Montserrat + Open Sans (non-render-blocking) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap">
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet"></noscript>
 
-  <!-- Stylesheet -->
-  <link rel="stylesheet" href="css/styles.css">
+  <!-- Critical CSS (inline) -->
+  <style>
+    :root{--color-bg:#0d0d0d;--color-surface:#1a1a1a;--color-accent:#E5383B;--color-text:#f0f0f0;--color-text-muted:#a0a0a0;--color-border:#2e2e2e;--font-heading:'Montserrat',sans-serif;--font-body:'Open Sans',sans-serif;--space-xs:.25rem;--space-sm:.5rem;--space-md:1rem;--space-lg:1.5rem;--space-xl:2rem;--space-2xl:3rem;--space-3xl:5rem;--container-max:1100px;--nav-height:68px;--radius:4px}*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{background-color:var(--color-bg);color:var(--color-text);font-family:var(--font-body);line-height:1.6}img{display:block;max-width:100%}a{color:inherit;text-decoration:none}ul[role="list"]{list-style:none}.container{width:100%;max-width:var(--container-max);margin-inline:auto;padding-inline:var(--space-lg)}.site-header{position:fixed;inset-block-start:0;inset-inline:0;z-index:100;height:var(--nav-height);background-color:var(--color-bg);border-bottom:1px solid var(--color-border)}.nav{display:flex;align-items:center;justify-content:space-between;height:100%;max-width:var(--container-max);margin-inline:auto;padding-inline:var(--space-lg)}.nav__logo{display:flex;align-items:center}.nav__logo-img{height:100px;width:auto;display:block}.nav__hamburger{display:flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;background:none;border:none;cursor:pointer;padding:var(--space-sm)}.nav__hamburger-bar{display:block;width:22px;height:2px;background-color:var(--color-text);border-radius:2px;transition:transform .25s ease,opacity .25s ease}.nav__hamburger[aria-expanded="true"] .nav__hamburger-bar:nth-child(1){transform:translateY(7px) rotate(45deg)}.nav__hamburger[aria-expanded="true"] .nav__hamburger-bar:nth-child(2){opacity:0}.nav__hamburger[aria-expanded="true"] .nav__hamburger-bar:nth-child(3){transform:translateY(-7px) rotate(-45deg)}.nav__menu{display:none;flex-direction:column;gap:0;position:absolute;inset-block-start:var(--nav-height);inset-inline:0;background-color:var(--color-surface);border-bottom:1px solid var(--color-border);padding-block:var(--space-md)}.nav__menu.is-open{display:flex}.nav__link,.nav__cta{display:block;padding:var(--space-md) var(--space-lg);font-family:var(--font-heading);font-size:.95rem;font-weight:600;letter-spacing:.03em}.nav__link{color:var(--color-text);transition:color .2s ease}.nav__link:hover,.nav__link:focus-visible,.nav__link--active{color:var(--color-accent)}.nav__cta{color:var(--color-accent)}.btn{display:inline-block;padding:.75rem 1.75rem;font-family:var(--font-heading);font-size:.95rem;font-weight:700;letter-spacing:.04em;border-radius:var(--radius);border:2px solid transparent;cursor:pointer;transition:background-color .2s ease,color .2s ease,border-color .2s ease;min-height:44px;text-align:center}.btn--primary{background-color:var(--color-accent);color:#fff;border-color:var(--color-accent)}.btn--primary:hover,.btn--primary:focus-visible{background-color:transparent;color:var(--color-accent)}.btn--outline{background-color:transparent;color:var(--color-text);border-color:var(--color-text)}.btn--outline:hover,.btn--outline:focus-visible{background-color:var(--color-text);color:var(--color-bg)}.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding-block-start:var(--nav-height);background-color:var(--color-surface);background-image:url('../images/hero/hero.webp');background-size:cover;background-position:center;background-repeat:no-repeat}.hero__overlay{position:absolute;inset:0;background:linear-gradient(135deg,rgba(13,13,13,.95) 0%,rgba(13,13,13,.75) 100%);z-index:1}.hero__content{position:relative;z-index:2;padding-block:var(--space-3xl)}.hero__heading{font-family:var(--font-heading);font-size:clamp(2rem,5vw,3.5rem);font-weight:800;line-height:1.1;margin-block-end:var(--space-lg);color:var(--color-text)}.hero__subheading{font-size:clamp(1.1rem,2.5vw,1.5rem);font-weight:600;color:var(--color-accent);margin-block-end:var(--space-lg)}.hero__body{font-size:1.05rem;line-height:1.7;color:var(--color-text-muted);max-width:700px;margin-block-end:var(--space-xl)}.hero__actions{display:flex;flex-wrap:wrap;gap:var(--space-md)}
+  </style>
+  
+  <!-- Full Stylesheet (deferred) -->
+  <link rel="preload" href="css/styles.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="css/styles.css"></noscript>
+
 </head>
 <body>
 
@@ -132,8 +151,8 @@
 
       <a href="#hero" class="nav__logo" aria-label="Obsidian Tint Co. — home">
         <picture>
-          <source srcset="images/logo/logo.webp" type="image/webp">
-          <img src="images/logo/logo.png" alt="Obsidian Tint Co." class="nav__logo-img">
+          <source srcset="images/logo/logo-240.webp 1x, images/logo/logo.webp 2x" type="image/webp">
+          <img src="images/logo/logo-240.png" srcset="images/logo/logo-240.png 1x, images/logo/logo.png 2x" alt="Obsidian Tint Co." class="nav__logo-img" width="100" height="100">
         </picture>
       </a>
 
@@ -679,8 +698,8 @@
 
       <div class="site-footer__brand">
         <picture>
-          <source srcset="images/logo/logo.webp" type="image/webp">
-          <img src="images/logo/logo.png" alt="Obsidian Tint Co." class="site-footer__logo-img">
+          <source srcset="images/logo/logo-240.webp 1x, images/logo/logo.webp 2x" type="image/webp">
+          <img src="images/logo/logo-240.png" srcset="images/logo/logo-240.png 1x, images/logo/logo.png 2x" alt="Obsidian Tint Co." class="site-footer__logo-img" width="120" height="120">
         </picture>
         <address class="site-footer__nap">
           <p>Charlotte, NC</p>
