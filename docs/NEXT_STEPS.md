@@ -239,11 +239,11 @@
 
 ### Tasks
 
-- [ ] Add Instagram icon link to the footer brand block, near the phone and email
-- [ ] Use Lucide `instagram` icon (already loaded via CDN)
-- [ ] Link to `https://www.instagram.com/obsidiantint/`
-- [ ] Add `target="_blank"` and `rel="noopener noreferrer"` to the link
-- [ ] Style to match existing footer link/icon patterns
+- [x] Add Instagram icon link to the footer brand block, near the phone and email
+- [x] Use Lucide `instagram` icon (already loaded via CDN)
+- [x] Link to `https://www.instagram.com/obsidiantint/`
+- [x] Add `target="_blank"` and `rel="noopener noreferrer"` to the link
+- [x] Style to match existing footer link/icon patterns
 
 ### Acceptance Criteria
 - Instagram icon visible in footer on all breakpoints

@@ -1041,11 +1041,19 @@ ul[role="list"] {
 .site-footer__nap a {
   color: var(--color-text-muted);
   transition: color 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
 }
 
 .site-footer__nap a:hover,
 .site-footer__nap a:focus-visible {
   color: var(--color-accent);
+}
+
+.site-footer__nap a svg {
+  width: 1.25rem;
+  height: 1.25rem;
 }
 
 .site-footer__nav ul {
