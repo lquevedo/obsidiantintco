@@ -1332,6 +1332,190 @@ ul[role="list"] {
   justify-content: center;
 }
 
+/* ============================================================
+   Blog Article (individual post page)
+   ============================================================ */
+.blog-article {
+  padding-block-start: calc(var(--nav-height) + var(--space-3xl));
+  padding-block-end: var(--space-3xl);
+  background-color: var(--color-bg);
+}
+
+.blog-article__container {
+  max-width: 760px;
+}
+
+.blog-article__header {
+  margin-block-end: var(--space-2xl);
+  padding-block-end: var(--space-2xl);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.blog-article__meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  margin-block-end: var(--space-lg);
+}
+
+.blog-article__back {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  transition: color 0.2s ease;
+}
+
+.blog-article__back:hover {
+  color: var(--color-accent);
+}
+
+.blog-article__back svg {
+  width: 16px;
+  height: 16px;
+  stroke: currentColor;
+}
+
+.blog-article__title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.6rem, 4vw, 2.25rem);
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--color-text);
+  margin-block-end: var(--space-md);
+}
+
+.blog-article__subtitle {
+  font-size: 1.05rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  max-width: 60ch;
+  margin-block-end: var(--space-md);
+}
+
+.blog-article__date {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+/* Article body — long-form typography */
+.blog-article__body {
+  line-height: 1.8;
+}
+
+.blog-article__body p {
+  font-size: 1rem;
+  color: var(--color-text-muted);
+  margin-block-end: var(--space-lg);
+}
+
+.blog-article__body h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(1.2rem, 3vw, 1.5rem);
+  font-weight: 700;
+  color: var(--color-text);
+  margin-block-start: var(--space-2xl);
+  margin-block-end: var(--space-md);
+}
+
+.blog-article__body ul,
+.blog-article__body ol {
+  padding-inline-start: var(--space-xl);
+  margin-block-end: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.blog-article__body li {
+  font-size: 1rem;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}
+
+.blog-article__body li strong {
+  color: var(--color-text);
+}
+
+.blog-article__body a {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  transition: color 0.2s ease;
+}
+
+.blog-article__body a:hover {
+  color: var(--color-text);
+}
+
+/* Table inside article */
+.blog-article__table-wrap {
+  overflow-x: auto;
+  margin-block-end: var(--space-lg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+.blog-article__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.blog-article__table th,
+.blog-article__table td {
+  padding: var(--space-md) var(--space-lg);
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.blog-article__table th {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text);
+  background-color: var(--color-surface);
+}
+
+.blog-article__table td {
+  color: var(--color-text-muted);
+}
+
+.blog-article__table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Article footer CTA */
+.blog-article__footer {
+  margin-block-start: var(--space-2xl);
+  padding-block-start: var(--space-2xl);
+  border-top: 1px solid var(--color-border);
+  text-align: center;
+}
+
+.blog-article__footer-heading {
+  font-family: var(--font-heading);
+  font-size: clamp(1.3rem, 3vw, 1.6rem);
+  font-weight: 800;
+  color: var(--color-text);
+  margin-block-end: var(--space-md);
+}
+
+.blog-article__footer-text {
+  font-size: 1rem;
+  color: var(--color-text-muted);
+  max-width: 55ch;
+  margin-inline: auto;
+  margin-block-end: var(--space-xl);
+  line-height: 1.6;
+}
+
 /* Desktop layout — single breakpoint */
 @media (min-width: 768px) {
   .nav__hamburger {
