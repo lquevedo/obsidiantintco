@@ -1615,3 +1615,54 @@ ul[role="list"] {
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+/* ─── Mobile Call Bar ───────────────────────────────────────────── */
+
+.mobile-call-bar {
+  display: flex;
+  position: fixed;
+  inset-block-end: 0;
+  inset-inline: 0;
+  z-index: 200;
+  background-color: var(--color-accent);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.mobile-call-bar__link svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.mobile-call-bar__link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  width: 100%;
+  padding-block: var(--space-md);
+  padding-inline: var(--space-lg);
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #fff;
+  min-height: 52px;
+}
+
+@media (min-width: 768px) {
+  .mobile-call-bar {
+    display: none;
+  }
+
+  body {
+    padding-block-end: 0;
+  }
+}
+
+/* push page content above fixed call bar on mobile */
+@media (max-width: 767px) {
+  body {
+    padding-block-end: 52px;
+  }
+}
