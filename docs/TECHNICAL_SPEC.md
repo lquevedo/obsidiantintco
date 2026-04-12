@@ -88,8 +88,8 @@ All content lives in `index.html`. Sections use anchor IDs for nav linking and C
 | Packages | `#packages` | Carbon, Ceramic, Partial — prices TBD |
 | Carbon vs Ceramic | `#comparison` | Simple comparison copy |
 | How It Works | `#how-it-works` | 3-step process |
-| Testimonials | `#reviews` | 3 placeholder reviews → replace with real Google reviews |
-| Service Area | `#service-area` | Charlotte + nearby cities, embedded Google Map (address TBD) |
+| Testimonials | `#reviews` | 3 hardcoded reviews |
+| Service Area | `#service-area` | Charlotte + nearby cities |
 | Quote Form | `#quote` | Hero CTA and all "Get a Quote" buttons anchor here |
 | Footer | — | NAP, nav links, copyright |
 
@@ -139,35 +139,3 @@ Email is hosted through **GoDaddy's email package** tied to the business domain 
 **Privacy-friendly alternative:** [Plausible](https://plausible.io/) (paid, no cookies, GDPR-compliant)
 
 GA4 snippet goes in `<head>` before closing tag. Do not hardcode measurement IDs in public repos — add via Netlify environment variable or a config comment noting where to insert.
-
----
-
-## 12. Placeholder Items (resolve before launch)
-
-These are referenced throughout the wireframe and must be filled in before going live:
-
-- [ ] Business phone number
-- [ ] Business email address (GoDaddy domain email — confirm exact address, e.g. `quotes@obsidiantintco.com`)
-- [ ] Business address + Google Maps embed code
-- [ ] Business hours
-- [ ] Carbon tint pricing (sedan, SUV, etc.)
-- [ ] Ceramic tint pricing
-- [ ] Film brand name(s)
-- [ ] Available tint shade percentages
-- [ ] Install time estimate
-- [ ] Real customer testimonials (replace placeholders)
-- [ ] Hero/gallery photos
-- [ ] Logo file
-- [ ] Domain name + Netlify DNS configuration
-- [ ] Web3Forms access key (from account setup)
-- [ ] GA4 measurement ID
-
----
-
-## 13. Out of Scope (for now)
-
-- Blog / articles (revisit after launch if SEO growth is a priority)
-- Online booking / scheduling system
-- Payment processing
-- CMS (Contentful, Sanity, etc.)
-- Any server-side code or database

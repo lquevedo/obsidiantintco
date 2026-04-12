@@ -273,16 +273,15 @@
 │                                                                      │
 │   We serve drivers from across the Charlotte metro area, including:  │
 │                                                                      │
-│   📍 Charlotte, NC       📍 Huntersville, NC                         │
-│   📍 Matthews, NC        📍 Concord, NC                              │
-│   📍 Mint Hill, NC       📍 Gastonia, NC                             │
+│   Charlotte, NC       Huntersville, NC                               |
+│   Matthews, NC        Concord, NC                                    │
+│   Mint Hill, NC       Gastonia, NC                                   │
 │                                                                      │
 │   Don't see your city? Reach out anyway — we can come to you or      │
 │   you can make the drive, either way we'll take care of you.         │
 │                                                                      │
-│                     [Get a Free Quote]                                │
+│                     [Get a Free Quote]                               │
 │                                                                      │
-│   <!-- Google Maps embed placeholder (commented out in source) -->   │
 └──────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -380,25 +379,3 @@
 
 - **Lucide Icons** — `https://unpkg.com/lucide@latest/dist/umd/lucide.min.js` (deferred)
 - **Main JS** — `js/main.js` (deferred) — handles hamburger menu, smooth scroll, footer year, form validation/submission, and icon initialization
-
----
-
-## Changes from Initial Wireframe → Production
-
-| Area | Initial Wireframe | Production |
-|---|---|---|
-| **Page count** | 2 pages planned (Home + Auto Tinting) | Single page with anchor sections |
-| **Placeholders** | Prices, phone, email, hours, address, brands TBD | All filled in ($180/$280/$99, 980-443-8393, alex@obsidiantint.co, Mon-Sun 8-6) |
-| **Testimonials** | 3 placeholder reviews (Marcus T., Jasmine R., Derek S.) | 3 real reviews (Danny R., Bryan E., Gabriella P.) |
-| **Service area cities** | 5 cities listed | 6 cities (added Gastonia) |
-| **Package pricing** | No prices shown | $180* carbon · $280* ceramic · $99* partial |
-| **Comparison section** | Simple bullet list | Full two-column visual comparison with icons and "VS" divider |
-| **Why Us section** | Plain bullet list | 4 icon cards in a grid |
-| **How It Works** | Plain numbered list | Styled numbered step cards |
-| **Form submission** | Not specified | Web3Forms with honeypot spam protection |
-| **Analytics** | Not mentioned | Google Analytics (G-DXF92P4R8P) |
-| **SEO** | Not mentioned | Full meta tags, Open Graph, canonical URL, JSON-LD schema |
-| **Map** | Placeholder for map embed | Commented out in HTML, not yet active |
-| **NC tint law section** | Separate section planned | Removed as standalone; referenced contextually |
-| **FAQ section** | Planned on auto tinting page | Not included in production |
-| **Film brands section** | Placeholder planned | Not included in production |
