@@ -36,9 +36,7 @@ obsidiantintco/
 ├── docs/
 │   ├── DESIGN_SYSTEM.md       # Design tokens, components, naming conventions
 │   ├── PAGE_TEMPLATE.md       # HTML scaffold for new pages
-│   ├── TECHNICAL_SPEC.md      # Tech stack, hosting, SEO checklist
-│   ├── SEO_STRATEGY.md        # Local SEO guide
-│   └── INITIAL_WIREFRAME.md   # Original content/copy reference
+│   └── SEO_STRATEGY.md        # Keyword map and local SEO reference
 ├── sitemap.xml
 ├── robots.txt
 └── README.md

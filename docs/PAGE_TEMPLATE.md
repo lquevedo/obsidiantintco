@@ -1,10 +1,23 @@
-# Page Template / Scaffold — Obsidian Tint Co.
+# Page Template — Obsidian Tint Co.
 
-Use this as the starting point for any new `.html` page. Replace bracketed placeholders with page-specific values.
+Copy-paste scaffold for new `.html` pages. Replace every `[bracketed]` placeholder before using.
+
+## What to customize per page
+
+| Placeholder | Replace with |
+|---|---|
+| `[Page Title]` | Page-specific title, ~50–60 chars total with ` \| Obsidian Tint Co.` suffix |
+| `[page-path]` | URL path, e.g. `blog/nc-tint-laws` (no leading slash) |
+| `[130–160 char description]` | City + benefit + CTA, within 130–160 characters |
+| `[section-id]` | Kebab-case anchor for each section |
+| `[block-name]` | BEM block class matching the section |
+| nav `href` anchors | Change `#section-id` → `/#section-id` when linking back to homepage from a subpage |
+
+Business info (name, phone, address, schema) is pre-filled and identical on every page — do not change.
 
 ---
 
-## 1. `<head>` Boilerplate
+## `<head>`
 
 ```html
 <!DOCTYPE html>
@@ -24,7 +37,7 @@ Use this as the starting point for any new `.html` page. Replace bracketed place
 
   <link rel="icon" type="image/png" href="/images/logo/logo.png">
 
-  <title>[Page Title — ~50-60 chars] | Obsidian Tint Co.</title>
+  <title>[Page Title] | Obsidian Tint Co.</title>
   <meta name="description" content="[130–160 char description with city + benefit + CTA]">
 
   <link rel="canonical" href="https://obsidiantint.co/[page-path]">
@@ -36,7 +49,7 @@ Use this as the starting point for any new `.html` page. Replace bracketed place
   <meta property="og:image" content="https://obsidiantint.co/images/hero/og-image.jpg">
   <meta property="og:url" content="https://obsidiantint.co/[page-path]">
 
-  <!-- LocalBusiness JSON-LD (same for every page) -->
+  <!-- LocalBusiness JSON-LD -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -76,9 +89,9 @@ Use this as the starting point for any new `.html` page. Replace bracketed place
 
 ---
 
-## 2. Navigation (copy verbatim)
+## Navigation
 
-The nav is identical on every page. The only change needed is updating `href="#section-id"` anchors to point to the correct page + anchor (e.g. `href="/#quote"` when linking back to the homepage quote form from a subpage).
+Identical on every page. When linking back to homepage sections from a subpage, use `href="/#section-id"` not `href="#section-id"`.
 
 ```html
 <body>
@@ -122,9 +135,7 @@ The nav is identical on every page. The only change needed is updating `href="#s
 
 ---
 
-## 3. `<main>` and Section Scaffold
-
-Wrap all page content in `<main id="main-content">`. Each section follows this pattern:
+## `<main>` and Section Scaffold
 
 ```html
   <main id="main-content">
@@ -142,15 +153,11 @@ Wrap all page content in `<main id="main-content">`. Each section follows this p
   </main>
 ```
 
-Key rules:
-- `id` on `<section>` = anchor target for nav/CTA links
-- `aria-labelledby` on `<section>` = the `id` of its `<h2>`
-- Every section gets a `.container` div as its direct child
-- The page's primary `<h1>` lives in the hero/top section only — all other section titles use `<h2>`
+Use `<h1>` only in the page's top/hero section. All other section titles use `<h2>`.
 
 ---
 
-## 4. Footer (copy verbatim)
+## Footer
 
 ```html
   <footer class="site-footer" role="contentinfo">
@@ -162,7 +169,7 @@ Key rules:
           <img src="/images/logo/logo.png" alt="Obsidian Tint Co." class="site-footer__logo-img">
         </picture>
         <address class="site-footer__nap">
-          <p>Charlotte, NC</p>
+          <p>14224 Crown Harbor Dr, Charlotte, NC 28278</p>
           <p><a href="tel:+19804438393">980-443-8393</a></p>
           <p><a href="mailto:alex@obsidiantint.co">alex@obsidiantint.co</a></p>
         </address>
@@ -175,6 +182,7 @@ Key rules:
           <li><a href="/#comparison">Carbon vs. Ceramic</a></li>
           <li><a href="/#how-it-works">How It Works</a></li>
           <li><a href="/#reviews">Reviews</a></li>
+          <li><a href="/#faq">FAQ</a></li>
           <li><a href="/#service-area">Service Area</a></li>
           <li><a href="/#quote">Get a Quote</a></li>
         </ul>
@@ -192,16 +200,13 @@ Key rules:
 
 ---
 
-## 5. Scripts (end of `<body>`)
+## Scripts (end of `<body>`)
+
+Lucide must come before `main.js` — `lucide.createIcons()` depends on the library being loaded first.
 
 ```html
-  <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
-
-  <!-- Main JS -->
   <script src="/js/main.js" defer></script>
 </body>
 </html>
 ```
-
-Both scripts use `defer` — order matters, Lucide must come before `main.js` so `lucide.createIcons()` has the library available.
