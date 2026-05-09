@@ -26,6 +26,7 @@
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
 
   <link rel="icon" type="image/png" href="/images/logo/logo.png">
 
@@ -77,6 +78,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet"></noscript>
 
+  <!-- Critical CSS (inline) -->
+  <style>:root{--color-bg:#0d0d0d;--color-text:#f0f0f0;--font-body:'Open Sans',sans-serif}*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html,body{background-color:var(--color-bg);color:var(--color-text);font-family:var(--font-body)}</style>
+
+  <!-- Full Stylesheet (deferred) -->
   <link rel="preload" href="../css/styles.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="../css/styles.css"></noscript>
 </head>
