@@ -12,6 +12,7 @@ Static lead-gen site for a Charlotte, NC automotive window tinting business. Liv
 | `css/styles.css` | All styles — BEM, CSS custom properties |
 | `js/main.js` | Nav toggle, smooth scroll, Lucide init, form UX (loaded on every page) |
 | `js/vehicles.js` | Make/model data for the quote form (homepage only) |
+| `netlify.toml` | Returns 404 for internal files (docs, scripts, config) |
 | `scripts/check.py` | Consistency checks — run after every change |
 | `sitemap.xml` | Update when adding new pages |
 | `docs/DESIGN_SYSTEM.md` | Read before touching any UI |
@@ -24,7 +25,12 @@ Static lead-gen site for a Charlotte, NC automotive window tinting business. Liv
 python3 scripts/check.py
 ```
 
-Must pass before a change is done. It checks local links and anchors, business info, prices, nav/footer sync, sitemap, raw CSS colors and image sizes. It does not check layout: view UI changes at mobile, 768px and 1024px widths.
+Must pass before a change is done. A Claude Code Stop hook (`.claude/settings.json`) and a GitHub Action (`.github/workflows/check.yml`) also run it. It checks local links and anchors, business info, prices, nav/footer sync, sitemap, raw CSS colors and image sizes. It does not check layout: view UI changes at mobile, 768px and 1024px widths.
+
+## Git Workflow
+
+- Work on a branch and open a pull request. A push to `main` goes live immediately.
+- Never commit to, push to or merge into `main` unless the user asks for it.
 
 ## Change Map — "Change X, Also Touch Y"
 
@@ -36,6 +42,7 @@ There is no templating, so shared content is copied by hand.
 | Nav or footer link | `index.html`, every `blog/*.html`, `docs/PAGE_TEMPLATE.md`. Subpages use `/#id`, homepage uses `#id` |
 | Phone, email, address, hours | All pages (visible text and JSON-LD), `docs/PAGE_TEMPLATE.md`, `README.md`, this file |
 | FAQ answer | Visible FAQ and the `FAQPage` JSON-LD, both in `index.html` |
+| New internal file or folder | Block it in `netlify.toml`; the whole repo is published |
 | New blog post | Copy the newest post, add a card to `blog/index.html`, add URL to `sitemap.xml` |
 | Section ID | Nav and footer links on all pages, CTA links, table below |
 | Quote form field | `ERROR_MESSAGES` and validation in `js/main.js` if required |
