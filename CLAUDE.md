@@ -10,7 +10,7 @@ Static lead-gen site for a Charlotte, NC automotive window tinting business. Liv
 | `blog/index.html` | Blog listing page |
 | `blog/*.html` | Blog posts, one file each |
 | `css/styles.css` | All styles — BEM, CSS custom properties |
-| `js/main.js` | Nav toggle, smooth scroll, Lucide init, form UX (loaded on every page) |
+| `js/main.js` | Nav toggle, smooth scroll, Lucide init, form UX, GA4 lead events (loaded on every page) |
 | `js/vehicles.js` | Make/model data for the quote form (homepage only) |
 | `netlify.toml` | Returns 404 for internal files (docs, scripts, config) |
 | `scripts/check.py` | Consistency checks — run after every change |
