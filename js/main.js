@@ -7,6 +7,25 @@ lucide.createIcons();
 const yearEl = document.getElementById('footer-year');
 if (yearEl) yearEl.textContent = new Date().getFullYear();
 
+/* ── Lead tracking (GA4) ─────────────────────────────────────
+   gtag() is defined inline in each page's <head>.
+   Never send names, phone numbers, emails or messages.        */
+function trackEvent(name, params = {}) {
+  if (typeof window.gtag !== 'function') return;
+  window.gtag('event', name, params);
+}
+
+const CONTACT_EVENTS = { 'tel:': 'click_to_call', 'mailto:': 'click_to_email' };
+
+document.addEventListener('click', e => {
+  const link = e.target.closest('a[href^="tel:"], a[href^="mailto:"]');
+  if (!link) return;
+  const area = link.closest('.promo-banner, header, footer, section');
+  trackEvent(CONTACT_EVENTS[link.protocol], {
+    link_location: area ? area.id || area.classList[0] || area.tagName.toLowerCase() : 'page',
+  });
+});
+
 /* ── Mobile nav: hamburger toggle ────────────────────────────
    Toggles .is-open on the menu and flips aria-expanded.       */
 const hamburger = document.querySelector('.nav__hamburger');
@@ -329,6 +348,10 @@ if (quoteForm) {
       const result = await response.json();
 
       if (result.success) {
+        trackEvent('generate_lead', {
+          lead_source:      'quote_form',
+          package_interest: data.get('package_interest'),
+        });
         quoteForm.reset();
         /* Reset vehicle dropdowns to initial state */
         if (makeSelect)  { resetSelect(makeSelect, 'Select make'); }
