@@ -232,7 +232,7 @@ Use `<h1>` only in the page's top/hero section. All other section titles use `<h
 Lucide must come before `main.js` — `lucide.createIcons()` depends on the library being loaded first.
 
 ```html
-  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+  <script src="https://unpkg.com/lucide@0.577.0/dist/umd/lucide.min.js" defer></script>
   <script src="/js/main.js" defer></script>
 </body>
 </html>
