@@ -564,6 +564,21 @@ ul[role="list"] {
   stroke: var(--color-accent);
 }
 
+.package-card__more {
+  align-self: flex-start;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  margin-block-end: var(--space-lg);
+  transition: color 0.2s ease;
+}
+
+.package-card__more:hover {
+  color: var(--color-text);
+}
+
 .package-card__cta {
   width: 100%;
   margin-block-start: auto;

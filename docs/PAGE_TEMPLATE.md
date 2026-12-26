@@ -204,6 +204,7 @@ Use `<h1>` only in the page's top/hero section. All other section titles use `<h
         <ul role="list">
           <li><a href="/#why-us">Why Us</a></li>
           <li><a href="/#packages">Packages</a></li>
+          <li><a href="/carbon-window-tint-charlotte.html">Carbon Tint</a></li>
           <li><a href="/#comparison">Carbon vs. Ceramic</a></li>
           <li><a href="/#how-it-works">How It Works</a></li>
           <li><a href="/#reviews">Reviews</a></li>
