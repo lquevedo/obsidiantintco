@@ -1595,6 +1595,72 @@ ul[role="list"] {
   line-height: 1.6;
 }
 
+/* ============================================================
+   Service Pages (one page per tint service)
+   ============================================================ */
+.service-hero {
+  padding-block-start: calc(var(--nav-height) + var(--space-3xl));
+  padding-block-end: var(--space-3xl);
+  background-color: var(--color-surface);
+}
+
+.service-hero__heading {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--color-text);
+  margin-block-end: var(--space-lg);
+}
+
+.service-hero__subheading {
+  font-size: clamp(1rem, 2.5vw, 1.2rem);
+  font-weight: 600;
+  color: var(--color-text);
+  max-width: 60ch;
+  margin-block-end: var(--space-md);
+}
+
+.service-hero__body {
+  color: var(--color-text-muted);
+  max-width: 60ch;
+  margin-block-end: var(--space-xl);
+}
+
+.service-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.service-copy {
+  padding-block: var(--space-3xl);
+  background-color: var(--color-bg);
+}
+
+.service-copy__text {
+  color: var(--color-text-muted);
+  line-height: 1.7;
+  max-width: 70ch;
+  margin-block-end: var(--space-md);
+}
+
+/* Text links inside body copy */
+.service-copy__text a,
+.faq__answer a,
+.comparison__summary a {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  transition: color 0.2s ease;
+}
+
+.service-copy__text a:hover,
+.faq__answer a:hover,
+.comparison__summary a:hover {
+  color: var(--color-text);
+}
+
 /* Desktop layout — single breakpoint */
 @media (min-width: 768px) {
   .nav__hamburger {
@@ -1684,6 +1750,10 @@ ul[role="list"] {
 
   .packages__grid {
     grid-template-columns: repeat(3, 1fr);
+  }
+
+  .packages__grid--pair {
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .blog-posts__grid {

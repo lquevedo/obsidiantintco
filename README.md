@@ -25,6 +25,7 @@ Obsidian Tint Co. is a brochure site (one main page plus a small blog) designed 
 ```
 obsidiantintco/
 ├── index.html          # Homepage — all main sections
+├── carbon-window-tint-charlotte.html  # Carbon tint service page
 ├── blog/               # Blog index and posts
 ├── css/
 │   └── styles.css      # All styles, BEM-inspired naming
