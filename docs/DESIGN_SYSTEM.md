@@ -186,6 +186,7 @@ Rules:
 - Color inherited from parent `color` property — set `color: var(--color-accent)` on container to tint red
 - Icons already in use: `tag`, `wrench`, `shield-check`, `map-pin`, `check`, `star`, `phone`, `mail`, `clock`, `circle-dollar-sign`, `thermometer`, `sun`, `wifi`, `flame`, `eye`, `shield`, `instagram`, `music`, `arrow-left`, `arrow-right`
 - Full set: lucide.dev
+- Version is pinned to `0.577.0` on every page. Lucide 1.x dropped brand icons, including `instagram`, so do not switch back to `@latest`
 
 ---
 

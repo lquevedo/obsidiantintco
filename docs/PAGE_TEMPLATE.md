@@ -204,6 +204,7 @@ Use `<h1>` only in the page's top/hero section. All other section titles use `<h
         <ul role="list">
           <li><a href="/#why-us">Why Us</a></li>
           <li><a href="/#packages">Packages</a></li>
+          <li><a href="/carbon-window-tint-charlotte.html">Carbon Tint</a></li>
           <li><a href="/#comparison">Carbon vs. Ceramic</a></li>
           <li><a href="/#how-it-works">How It Works</a></li>
           <li><a href="/#reviews">Reviews</a></li>
@@ -231,7 +232,7 @@ Use `<h1>` only in the page's top/hero section. All other section titles use `<h
 Lucide must come before `main.js` — `lucide.createIcons()` depends on the library being loaded first.
 
 ```html
-  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+  <script src="https://unpkg.com/lucide@0.577.0/dist/umd/lucide.min.js" defer></script>
   <script src="/js/main.js" defer></script>
 </body>
 </html>
