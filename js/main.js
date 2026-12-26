@@ -48,9 +48,10 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 });
 
 /* ── Active nav link on scroll ───────────────────────────────
-   Highlights the nav link whose section is currently in view. */
+   Highlights the nav link whose section is currently in view.
+   In-page links only, so the Blog link stays active on blog pages. */
 const sections  = document.querySelectorAll('section[id]');
-const navLinks  = document.querySelectorAll('.nav__link');
+const navLinks  = document.querySelectorAll('.nav__link[href^="#"]');
 
 const observerOptions = {
   root: null,

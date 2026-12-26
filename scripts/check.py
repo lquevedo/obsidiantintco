@@ -26,7 +26,12 @@ NON_PACKAGE_AMOUNTS = {
 
 HOME = ROOT / "index.html"
 TEMPLATE = ROOT / "docs/PAGE_TEMPLATE.md"
-PAGES = [HOME] + sorted(p for p in ROOT.rglob("*.html") if p != HOME)
+PAGES = [HOME] + sorted(
+    p
+    for p in ROOT.rglob("*.html")
+    # Skip dot folders: .claude/worktrees can hold full copies of the site.
+    if p != HOME and not any(part.startswith(".") for part in p.relative_to(ROOT).parts)
+)
 DOCS = [ROOT / "CLAUDE.md", ROOT / "README.md"] + sorted((ROOT / "docs").glob("*.md"))
 
 errors = []

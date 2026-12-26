@@ -42,6 +42,7 @@ obsidiantintco/
 ├── scripts/
 │   └── check.py        # Consistency checks (run before committing)
 ├── CLAUDE.md           # Context and rules for AI agents
+├── netlify.toml        # Hides internal files from the live site
 ├── sitemap.xml
 ├── robots.txt
 └── README.md

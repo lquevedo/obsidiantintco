@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "grep -q '\"stop_hook_active\": *true' && exit 0; out=$(python3 \"$CLAUDE_PROJECT_DIR/scripts/check.py\" 2>&1) || { echo \"$out\" >&2; exit 2; }",
+            "timeout": 30,
+            "statusMessage": "Running site checks"
+          }
+        ]
+      }
+    ]
+  }
+}
