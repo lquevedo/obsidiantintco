@@ -11,6 +11,15 @@
   --color-text:        #f0f0f0;
   --color-text-muted:  #a0a0a0;
   --color-border:      #2e2e2e;
+  --color-on-accent:   #fff;
+  --color-accent-soft: rgba(229, 56, 59, 0.08);
+  --color-success:     #4ade80;
+  --color-success-soft: rgba(74, 222, 128, 0.08);
+
+  /* Overlays on top of photos */
+  --overlay-light:  rgba(0, 0, 0, 0.45);
+  --overlay-medium: rgba(0, 0, 0, 0.65);
+  --overlay-heavy:  rgba(0, 0, 0, 0.85);
 
   /* Typography */
   --font-heading: 'Montserrat', sans-serif;
@@ -185,6 +194,26 @@ ul[role="list"] {
   color: var(--color-accent);
 }
 
+/* Call button — subpages only; the homepage uses the promo banner */
+.nav__cta {
+  display: block;
+  margin: var(--space-sm) var(--space-lg);
+  padding: var(--space-sm) var(--space-md);
+  background-color: var(--color-accent);
+  color: var(--color-on-accent);
+  border-radius: var(--radius);
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-align: center;
+  white-space: nowrap;
+  transition: opacity 0.2s ease;
+}
+
+.nav__cta:hover,
+.nav__cta:focus-visible {
+  opacity: 0.8;
+}
 
 /* ============================================================
    Promo Banner  (all devices)
@@ -212,7 +241,7 @@ ul[role="list"] {
 
 .promo-banner__message {
   font-size: 0.875rem;
-  color: #fff;
+  color: var(--color-on-accent);
 }
 
 .promo-banner__call {
@@ -222,7 +251,7 @@ ul[role="list"] {
   font-family: var(--font-heading);
   font-size: 0.875rem;
   font-weight: 700;
-  color: #fff;
+  color: var(--color-on-accent);
   text-decoration: none;
   transition: opacity 0.2s ease;
 }
@@ -258,7 +287,7 @@ ul[role="list"] {
 
 .btn--primary {
   background-color: var(--color-accent);
-  color: #fff;
+  color: var(--color-on-accent);
   border-color: var(--color-accent);
 }
 
@@ -305,8 +334,8 @@ ul[role="list"] {
   inset: 0;
   background: linear-gradient(
     to bottom,
-    rgba(0, 0, 0, 0.65) 0%,
-    rgba(0, 0, 0, 0.45) 100%
+    var(--overlay-medium) 0%,
+    var(--overlay-light) 100%
   );
 }
 
@@ -315,7 +344,7 @@ ul[role="list"] {
   z-index: 1;
   padding-block: var(--space-3xl);
   max-width: 720px;
-  background-color: rgba(0, 0, 0, 0.85);
+  background-color: var(--overlay-heavy);
 }
 
 .hero__heading {
@@ -1045,15 +1074,15 @@ ul[role="list"] {
 }
 
 .form-message--success {
-  color: #4ade80;
-  border-color: #4ade80;
-  background-color: rgba(74, 222, 128, 0.08);
+  color: var(--color-success);
+  border-color: var(--color-success);
+  background-color: var(--color-success-soft);
 }
 
 .form-message--error {
   color: var(--color-accent);
   border-color: var(--color-accent);
-  background-color: rgba(229, 56, 59, 0.08);
+  background-color: var(--color-accent-soft);
 }
 
 /* ============================================================
@@ -1584,7 +1613,12 @@ ul[role="list"] {
   }
 
   .nav__link {
-    padding: var(--space-sm) var(--space-md);
+    padding: var(--space-sm);
+    white-space: nowrap;
+  }
+
+  .nav__cta {
+    margin: 0;
   }
 
   .why-us__grid {
@@ -1640,6 +1674,10 @@ ul[role="list"] {
 }
 
 @media (min-width: 1024px) {
+  .nav__link {
+    padding-inline: var(--space-md);
+  }
+
   .why-us__grid {
     grid-template-columns: repeat(4, 1fr);
   }

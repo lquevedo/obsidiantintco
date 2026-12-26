@@ -6,18 +6,49 @@ Static lead-gen site for a Charlotte, NC automotive window tinting business. Liv
 
 | File | Role |
 |---|---|
-| `index.html` | Entire site — all sections live here |
+| `index.html` | Homepage — all main sections. Source of truth for prices, business info, nav, footer |
+| `blog/index.html` | Blog listing page |
+| `blog/*.html` | Blog posts, one file each |
 | `css/styles.css` | All styles — BEM, CSS custom properties |
-| `js/main.js` | Nav toggle, smooth scroll, Lucide init, form UX |
+| `js/main.js` | Nav toggle, smooth scroll, Lucide init, form UX (loaded on every page) |
+| `js/vehicles.js` | Make/model data for the quote form (homepage only) |
+| `scripts/check.py` | Consistency checks — run after every change |
 | `sitemap.xml` | Update when adding new pages |
 | `docs/DESIGN_SYSTEM.md` | Read before touching any UI |
 | `docs/PAGE_TEMPLATE.md` | Copy-paste scaffold for new HTML pages |
 | `docs/SEO_STRATEGY.md` | Keyword map, local signals, technical checklist |
 
+## Verify Every Change
+
+```bash
+python3 scripts/check.py
+```
+
+Must pass before a change is done. It checks local links and anchors, business info, prices, nav/footer sync, sitemap, raw CSS colors and image sizes. It does not check layout: view UI changes at mobile, 768px and 1024px widths.
+
+## Change Map — "Change X, Also Touch Y"
+
+There is no templating, so shared content is copied by hand.
+
+| Changing | Also update |
+|---|---|
+| Package price | `index.html` cards, `blog/carbon-vs-ceramic-tint.html` (body text and table), example in `docs/SEO_STRATEGY.md` |
+| Nav or footer link | `index.html`, every `blog/*.html`, `docs/PAGE_TEMPLATE.md`. Subpages use `/#id`, homepage uses `#id` |
+| Phone, email, address, hours | All pages (visible text and JSON-LD), `docs/PAGE_TEMPLATE.md`, `README.md`, this file |
+| FAQ answer | Visible FAQ and the `FAQPage` JSON-LD, both in `index.html` |
+| New blog post | Copy the newest post, add a card to `blog/index.html`, add URL to `sitemap.xml` |
+| Section ID | Nav and footer links on all pages, CTA links, table below |
+| Quote form field | `ERROR_MESSAGES` and validation in `js/main.js` if required |
+| Design token | `:root` in `css/styles.css`, table in `docs/DESIGN_SYSTEM.md` |
+
+Known differences, not mistakes:
+- Only the homepage has the promo banner. Subpages have a `.nav__cta` call button instead.
+- The footer shows "Charlotte, NC", not the street address. The street address is in JSON-LD only.
+
 ## Hard Constraints
 
 - No npm, no build step, no frameworks. CDN only (Lucide, Google Fonts).
-- Never hardcode raw color/spacing values — always use CSS custom properties.
+- Never hardcode raw color/spacing values — always use CSS custom properties. Only exception: colors inside SVG data URIs.
 - CSS naming: BEM (`block__element--modifier`). No utility classes except `.container`, `.btn`, `.btn--primary`, `.btn--outline`, `.section-heading`, `.section-subheading`.
 - New CSS goes above the `@media` breakpoint blocks in `styles.css` — breakpoints must remain last.
 - Images: WebP + `<picture>` fallback, `loading="lazy"` below fold, <200KB each.
@@ -25,6 +56,8 @@ Static lead-gen site for a Charlotte, NC automotive window tinting business. Liv
 - Two breakpoints only: `768px` (tablet) and `1024px` (wide desktop).
 
 ## Current Section Inventory (`index.html`)
+
+The fixed promo banner (`.promo-banner`) sits between the header and `<main>`.
 
 | Order | Section | ID | CSS block | Background |
 |---|---|---|---|---|
@@ -44,10 +77,11 @@ Note: FAQ and Service Area both use `--color-surface` (adjacent, no alternation 
 ## Adding a New Section — Procedure
 
 1. Pick background: check the section above in the table — use the opposite token.
-2. Add HTML to `index.html` using the section scaffold in `docs/DESIGN_SYSTEM.md` § 2.2.
+2. Add HTML to `index.html` using the section scaffold in `docs/DESIGN_SYSTEM.md` § 2.1.
 3. Add CSS to `styles.css` in a new block comment section, above the first `@media` block.
-4. If a new nav link is needed: update both the `<nav>` in `<header>` and the footer `<nav>`.
+4. If a new nav link is needed: update the header `<nav>` and footer `<nav>` on every page (see Change Map).
 5. If a new page: start from `docs/PAGE_TEMPLATE.md`, update `sitemap.xml`.
+6. Run `python3 scripts/check.py`.
 
 ## Business Info (use for copy/schema/NAP)
 
