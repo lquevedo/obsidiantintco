@@ -22,15 +22,15 @@ Keyword map, local signals, and technical checklist. For NAP/business info, see 
 | Comparison (H2) | carbon vs ceramic window tint |
 | FAQ answers | nc window tint laws, how long does tint last, carbon vs ceramic, tint cost charlotte |
 | Service Area | charlotte + nearby city names in natural sentences |
-| Blog (future) | long-tail: "nc tint laws 2026", "carbon vs ceramic tint", "how to care for new tint" |
+| Blog (`blog/`) | long-tail: "nc tint laws 2026", "carbon vs ceramic tint", "how to care for new tint" |
 
 ---
 
 ## 2. Local SEO Signals
 
-**NAP consistency** — Name, Address, Phone must be identical across:
-- Footer `<address>` block
-- Quote contact block (if present)
+**NAP consistency** — Name, Address, Phone must match across:
+- Footer `<address>` block (shows "Charlotte, NC" only, not the street address)
+- Quote contact block
 - `AutomotiveBusiness` JSON-LD schema
 - Google Business Profile listing
 
@@ -47,9 +47,9 @@ Charlotte, Matthews, Mint Hill, Huntersville, Concord, Indian Trail, Pineville, 
 
 ## 3. Schema
 
-`AutomotiveBusiness` JSON-LD is pre-filled in `docs/PAGE_TEMPLATE.md` and live in `index.html`. If business info changes, update both.
+`AutomotiveBusiness` JSON-LD is live on every page and pre-filled in `docs/PAGE_TEMPLATE.md`. If business info changes, update all of them; `scripts/check.py` catches mismatches.
 
-**FAQPage schema** — add when FAQ section is built. Separate `<script type="application/ld+json">` block alongside the existing one:
+**FAQPage schema** — live in `index.html` in its own `<script type="application/ld+json">` block. When a visible FAQ answer changes, update the matching schema entry. Blog posts also carry an `Article` block. FAQ entry format:
 
 ```json
 {
@@ -74,7 +74,7 @@ Validate at: validator.schema.org and search.google.com/test/rich-results
 
 ## 4. Technical Checklist
 
-Run after any significant change:
+Run `python3 scripts/check.py` first; it covers image sizes, sitemap entries, links and business info. Then check the rest by hand after any significant change:
 
 - [ ] `<title>` ≤60 chars total, includes primary keyword + city
 - [ ] Meta description 130–160 chars, includes city + pricing + CTA

@@ -4,7 +4,7 @@ A modern, SEO-optimized marketing website for a local window tinting business in
 
 ## 🚀 Overview
 
-Obsidian Tint Co. is a single-page brochure site designed to generate leads for a Charlotte-based automotive window tinting service. The site features carbon and ceramic tint packages, customer testimonials, service area information, and a quote request form.
+Obsidian Tint Co. is a brochure site (one main page plus a small blog) designed to generate leads for a Charlotte-based automotive window tinting service. The site features carbon and ceramic tint packages, customer testimonials, service area information, and a quote request form.
 
 **Live Site:** [obsidiantint.co](https://obsidiantint.co)
 
@@ -24,11 +24,13 @@ Obsidian Tint Co. is a single-page brochure site designed to generate leads for 
 
 ```
 obsidiantintco/
-├── index.html          # Single-page site
+├── index.html          # Homepage — all main sections
+├── blog/               # Blog index and posts
 ├── css/
 │   └── styles.css      # All styles, BEM-inspired naming
 ├── js/
-│   └── main.js         # Nav toggle, smooth scroll, form handling
+│   ├── main.js         # Nav toggle, smooth scroll, form handling
+│   └── vehicles.js     # Make/model data for the quote form
 ├── images/
 │   ├── hero/           # Hero background images
 │   ├── gallery/        # Before/after tint photos
@@ -37,6 +39,9 @@ obsidiantintco/
 │   ├── DESIGN_SYSTEM.md       # Design tokens, components, naming conventions
 │   ├── PAGE_TEMPLATE.md       # HTML scaffold for new pages
 │   └── SEO_STRATEGY.md        # Keyword map and local SEO reference
+├── scripts/
+│   └── check.py        # Consistency checks (run before committing)
+├── CLAUDE.md           # Context and rules for AI agents
 ├── sitemap.xml
 ├── robots.txt
 └── README.md
@@ -59,6 +64,7 @@ The site uses a consistent design system documented in `docs/DESIGN_SYSTEM.md`:
 3. Follow the BEM naming convention for new CSS
 4. Update navigation links in header and footer
 5. Add the page to `sitemap.xml`
+6. Run `python3 scripts/check.py`
 
 ## 🔧 Local Development
 
@@ -93,7 +99,7 @@ See `docs/SEO_STRATEGY.md` for full local SEO guidelines.
 
 Quote requests are handled by **Web3Forms** (serverless, no backend required). Submissions are forwarded to `alex@obsidiantint.co`.
 
-- Client-side validation (name, phone required)
+- Client-side validation (name, phone, vehicle, package and windows required)
 - Honeypot spam protection
 - Success/error messaging via JS
 

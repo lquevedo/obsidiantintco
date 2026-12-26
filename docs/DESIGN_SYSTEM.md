@@ -18,6 +18,13 @@ Never hardcode raw values. Always reference these custom properties.
 | `--color-text` | `#f0f0f0` | Primary text |
 | `--color-text-muted` | `#a0a0a0` | Secondary text, card body copy |
 | `--color-border` | `#2e2e2e` | All borders and dividers |
+| `--color-on-accent` | `#fff` | Text on accent red backgrounds |
+| `--color-accent-soft` | `rgba(229, 56, 59, 0.08)` | Error message background |
+| `--color-success` | `#4ade80` | Success message text and border |
+| `--color-success-soft` | `rgba(74, 222, 128, 0.08)` | Success message background |
+| `--overlay-light` / `--overlay-medium` / `--overlay-heavy` | black at 0.45 / 0.65 / 0.85 | Darkening layers over photos |
+
+Exception: SVG data URIs can't read custom properties, so icon strokes inside `url("data:...")` use raw hex. Match them to a token value by hand.
 
 ### Typography
 
@@ -46,6 +53,7 @@ Montserrat weights loaded: 400, 600, 700, 800. Open Sans: 400, 500, 600.
 |---|---|---|
 | `--container-max` | `1100px` | Max width on all `.container` wrappers |
 | `--nav-height` | `68px` | Fixed header height; scroll offset in JS |
+| `--banner-height` | `40px` | Fixed promo banner height (homepage only) |
 | `--radius` | `4px` | All border radii — cards, buttons, inputs |
 
 ### Breakpoints
@@ -55,7 +63,7 @@ Two only. Mobile-first.
 | Value | What changes |
 |---|---|
 | `min-width: 768px` | Nav → inline; most grids → 2-col; quote + footer → 2-col |
-| `min-width: 1024px` | Why Us → 4-col; Packages → 3-col |
+| `min-width: 1024px` | Why Us → 4-col; Packages → 3-col; blog cards → 3-col |
 
 ---
 
@@ -176,7 +184,7 @@ Rules:
 
 - Always `aria-hidden="true"` — icons are decorative
 - Color inherited from parent `color` property — set `color: var(--color-accent)` on container to tint red
-- Icons already in use: `tag`, `wrench`, `shield-check`, `map-pin`, `check`, `star`, `phone`, `mail`, `clock`, `circle-dollar-sign`, `thermometer`, `sun`, `wifi`, `flame`, `eye`, `shield`, `map`, `instagram`
+- Icons already in use: `tag`, `wrench`, `shield-check`, `map-pin`, `check`, `star`, `phone`, `mail`, `clock`, `circle-dollar-sign`, `thermometer`, `sun`, `wifi`, `flame`, `eye`, `shield`, `instagram`, `music`, `arrow-left`, `arrow-right`
 - Full set: lucide.dev
 
 ---
@@ -211,7 +219,7 @@ New section styles go in a new block comment above the first `@media` block:
    ============================================================ */
 ```
 
-Sections in `styles.css` follow the same top-to-bottom order as `index.html`. `@media` blocks must remain last.
+Homepage blocks in `styles.css` roughly follow `index.html` order (FAQ comes after the footer), then blog blocks. `@media` blocks must remain last.
 
 ### File Naming
 

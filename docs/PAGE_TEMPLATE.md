@@ -7,13 +7,17 @@ Copy-paste scaffold for new `.html` pages. Replace every `[bracketed]` placehold
 | Placeholder | Replace with |
 |---|---|
 | `[Page Title]` | Page-specific title, ~50–60 chars total with ` \| Obsidian Tint Co.` suffix |
-| `[page-path]` | URL path, e.g. `blog/nc-tint-laws` (no leading slash) |
+| `[page-path]` | URL path, e.g. `blog/nc-window-tint-laws-2026.html` (no leading slash, keep `.html`) |
 | `[130–160 char description]` | City + benefit + CTA, within 130–160 characters |
 | `[section-id]` | Kebab-case anchor for each section |
 | `[block-name]` | BEM block class matching the section |
 | nav `href` anchors | Change `#section-id` → `/#section-id` when linking back to homepage from a subpage |
 
 Business info (name, phone, address, schema) is pre-filled and identical on every page — do not change.
+
+**Writing a blog post?** Copy the newest file in `blog/` instead. It has the `Article` JSON-LD and `.blog-article` markup that this generic scaffold leaves out.
+
+`scripts/check.py` compares the header, footer and business schema below with `index.html`, so keep them in sync.
 
 ---
 
@@ -23,39 +27,56 @@ Business info (name, phone, address, schema) is pre-filled and identical on ever
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DXF92P4R8P"></script>
+  <!-- Google tag (gtag.js) - Deferred Loading -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-DXF92P4R8P');
+
+    // Load GA after page is interactive
+    function loadGA() {
+      var script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://www.googletagmanager.com/gtag/js?id=G-DXF92P4R8P';
+      document.head.appendChild(script);
+    }
+
+    // Use requestIdleCallback if available, otherwise setTimeout
+    if ('requestIdleCallback' in window) {
+      requestIdleCallback(loadGA);
+    } else {
+      setTimeout(loadGA, 2000);
+    }
   </script>
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
 
   <link rel="icon" type="image/png" href="/images/logo/logo.png">
 
   <title>[Page Title] | Obsidian Tint Co.</title>
   <meta name="description" content="[130–160 char description with city + benefit + CTA]">
+  <meta name="robots" content="index, follow">
 
+  <!-- Canonical -->
   <link rel="canonical" href="https://obsidiantint.co/[page-path]">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="[Same as <title>]">
   <meta property="og:description" content="[Same as meta description]">
-  <meta property="og:image" content="https://obsidiantint.co/images/hero/og-image.jpg">
+  <meta property="og:image" content="https://obsidiantint.co/images/hero/hero.jpg">
   <meta property="og:url" content="https://obsidiantint.co/[page-path]">
 
-  <!-- LocalBusiness JSON-LD -->
+  <!-- LocalBusiness JSON-LD Schema -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "AutomotiveBusiness",
     "name": "Obsidian Tint Co.",
-    "image": "https://obsidiantint.co/images/hero/og-image.jpg",
+    "image": "https://obsidiantint.co/images/hero/hero.jpg",
     "telephone": "+19804438393",
     "address": {
       "@type": "PostalAddress",
@@ -76,7 +97,7 @@ Business info (name, phone, address, schema) is pre-filled and identical on ever
   }
   </script>
 
-  <!-- Google Fonts (non-render-blocking) -->
+  <!-- Google Fonts: Montserrat + Open Sans (non-render-blocking) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap">
@@ -91,7 +112,7 @@ Business info (name, phone, address, schema) is pre-filled and identical on ever
 
 ## Navigation
 
-Identical on every page. When linking back to homepage sections from a subpage, use `href="/#section-id"` not `href="#section-id"`.
+Links are identical on every page. Subpages also have the `.nav__cta` call button; the homepage has the promo banner instead. On blog pages, add `nav__link--active` to the Blog link. When linking back to homepage sections from a subpage, use `href="/#section-id"` not `href="#section-id"`.
 
 ```html
 <body>
@@ -100,8 +121,8 @@ Identical on every page. When linking back to homepage sections from a subpage, 
 
       <a href="/" class="nav__logo" aria-label="Obsidian Tint Co. — home">
         <picture>
-          <source srcset="/images/logo/logo.webp" type="image/webp">
-          <img src="/images/logo/logo.png" alt="Obsidian Tint Co." class="nav__logo-img">
+          <source srcset="/images/logo/logo-240.webp 1x, /images/logo/logo.webp 2x" type="image/webp">
+          <img src="/images/logo/logo-240.png" srcset="/images/logo/logo-240.png 1x, /images/logo/logo.png 2x" alt="Obsidian Tint Co." class="nav__logo-img" width="100" height="100">
         </picture>
       </a>
 
@@ -121,6 +142,8 @@ Identical on every page. When linking back to homepage sections from a subpage, 
         <li><a class="nav__link" href="/#why-us">Why Us</a></li>
         <li><a class="nav__link" href="/#packages">Packages</a></li>
         <li><a class="nav__link" href="/#reviews">Reviews</a></li>
+        <li><a class="nav__link" href="/#faq">FAQ</a></li>
+        <li><a class="nav__link" href="/blog/">Blog</a></li>
         <li><a class="nav__link" href="/#quote">Get a Quote</a></li>
         <li>
           <a class="nav__cta" href="tel:+19804438393" aria-label="Call Obsidian Tint Co.">
@@ -165,13 +188,15 @@ Use `<h1>` only in the page's top/hero section. All other section titles use `<h
 
       <div class="site-footer__brand">
         <picture>
-          <source srcset="/images/logo/logo.webp" type="image/webp">
-          <img src="/images/logo/logo.png" alt="Obsidian Tint Co." class="site-footer__logo-img">
+          <source srcset="/images/logo/logo-240.webp 1x, /images/logo/logo.webp 2x" type="image/webp">
+          <img src="/images/logo/logo-240.png" srcset="/images/logo/logo-240.png 1x, /images/logo/logo.png 2x" alt="Obsidian Tint Co." class="site-footer__logo-img" width="120" height="120">
         </picture>
         <address class="site-footer__nap">
-          <p>14224 Crown Harbor Dr, Charlotte, NC 28278</p>
+          <p>Charlotte, NC</p>
           <p><a href="tel:+19804438393">980-443-8393</a></p>
           <p><a href="mailto:alex@obsidiantint.co">alex@obsidiantint.co</a></p>
+          <p><a href="https://www.instagram.com/obsidiantint.co/" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram"><i data-lucide="instagram"></i> Instagram</a></p>
+          <p><a href="https://www.tiktok.com/@obsidiantintco" target="_blank" rel="noopener noreferrer" aria-label="Follow us on TikTok"><i data-lucide="music"></i> TikTok</a></p>
         </address>
       </div>
 
@@ -185,6 +210,7 @@ Use `<h1>` only in the page's top/hero section. All other section titles use `<h
           <li><a href="/#faq">FAQ</a></li>
           <li><a href="/#service-area">Service Area</a></li>
           <li><a href="/#quote">Get a Quote</a></li>
+          <li><a href="/blog/">Blog</a></li>
         </ul>
       </nav>
 
