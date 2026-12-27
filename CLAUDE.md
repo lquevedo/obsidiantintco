@@ -8,6 +8,7 @@ Static lead-gen site for a Charlotte, NC automotive window tinting business. Liv
 |---|---|
 | `index.html` | Homepage — all main sections. Source of truth for prices, business info, nav, footer |
 | `carbon-window-tint-charlotte.html` | Carbon tint service page. Pattern for future service pages (`.service-*` styles) |
+| `ceramic-window-tint-charlotte.html` | Ceramic tint service page, same structure |
 | `blog/index.html` | Blog listing page |
 | `blog/*.html` | Blog posts, one file each |
 | `css/styles.css` | All styles — BEM, CSS custom properties |
@@ -39,10 +40,10 @@ There is no templating, so shared content is copied by hand.
 
 | Changing | Also update |
 |---|---|
-| Package price | `index.html` cards, `carbon-window-tint-charlotte.html` (text, cards, table, meta description, `Service` JSON-LD), `blog/carbon-vs-ceramic-tint.html` (body text and table), example in `docs/SEO_STRATEGY.md` |
-| Nav or footer link | `index.html`, every `blog/*.html`, `docs/PAGE_TEMPLATE.md`. Subpages use `/#id`, homepage uses `#id` |
+| Package price | `index.html` cards, `carbon-window-tint-charlotte.html` and `ceramic-window-tint-charlotte.html` (text, cards, table, meta description, `Service` JSON-LD), `blog/carbon-vs-ceramic-tint.html` (body text and table), example in `docs/SEO_STRATEGY.md` |
+| Nav or footer link | `index.html`, both service pages, every `blog/*.html`, `docs/PAGE_TEMPLATE.md`. Subpages use `/#id`, homepage uses `#id` |
 | Phone, email, address, hours | All pages (visible text and JSON-LD), `docs/PAGE_TEMPLATE.md`, `README.md`, this file |
-| FAQ answer | Visible FAQ and the `FAQPage` JSON-LD, both in `index.html`. `carbon-window-tint-charlotte.html` repeats some answers |
+| FAQ answer | Visible FAQ and the `FAQPage` JSON-LD, both in `index.html`. `carbon-window-tint-charlotte.html` and `ceramic-window-tint-charlotte.html` repeat some answers |
 | New internal file or folder | Block it in `netlify.toml`; the whole repo is published |
 | New blog post | Copy the newest post, add a card to `blog/index.html`, add URL to `sitemap.xml` |
 | Section ID | Nav and footer links on all pages, CTA links, table below |
