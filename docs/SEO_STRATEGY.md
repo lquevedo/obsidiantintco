@@ -20,6 +20,7 @@ Keyword map, local signals, and technical checklist. For NAP/business info, see 
 | H1 / Hero | car window tinting charlotte nc |
 | Packages (H2) | carbon window tint charlotte, ceramic window tint charlotte |
 | `carbon-window-tint-charlotte.html` | carbon window tint charlotte, carbon window tinting charlotte nc |
+| `ceramic-window-tint-charlotte.html` | ceramic window tint charlotte, ceramic window tinting charlotte nc |
 | Comparison (H2) | carbon vs ceramic window tint |
 | FAQ answers | nc window tint laws, how long does tint last, carbon vs ceramic, tint cost charlotte |
 | Service Area | charlotte + nearby city names in natural sentences |
